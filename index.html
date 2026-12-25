@@ -1,330 +1,367 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Abhinav Pandey</title>
-<meta name="description" content="Abhinav Pandey, full-stack developer in Meerut. Built KaunsaCareer and Abhi. Can join within 7 days.">
+<meta name="description" content="Abhinav Pandey, full-stack developer in Meerut. Built MeriGali, KaunsaCareer and Abhi. Can join within 7 days.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://portfolio-abhinav-frontend.vercel.app/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://portfolio-abhinav-frontend.vercel.app/">
 <meta property="og:title" content="Abhinav Pandey, full-stack developer">
-<meta property="og:description" content="I built KaunsaCareer and Abhi, my AI twin. Based in Meerut. Can join within 7 days.">
+<meta property="og:description" content="I built MeriGali, KaunsaCareer and Abhi, my AI twin. Based in Meerut. Can join within 7 days.">
 <meta property="og:image" content="https://portfolio-abhinav-frontend.vercel.app/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23639ee2' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%23161616' stroke-width='5' d='M7 28 16 5l9 23M10 20h12'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&family=Mukta:wght@400;600;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b5e0ee' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%231a1a1a' stroke-width='5' d='M7 28 16 5l9 23M10 20h12'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400..800&display=swap">
 <style>
-/* colours sampled from the ID photo: backdrop blue, suit black, lanyard orange (actions only) */
-:root{color-scheme:light;--blue:#639ee2;--ink:#161616;--orange:#ff7a1f;--line:1.5px solid}
-*{box-sizing:border-box;min-width:0}
+/* Hallmark · shape: things you open · genre: playful · theme: custom · redesign: restyle · job: hire · idea: "Every section is an object you open: his ID card, a shelf of files, two shop shutters, a sentence and a letter." · vibe: "light, bold, hands-on, from Meerut"
+ * paper: oklch(98.6% 0.006 205) · accent: oklch(70% 0.19 47) · display: Rethink Sans · body: Rethink Sans · hero: a full field of ID-photo blue with the name and a hanging ID card · nav: three plain links · footer: the contact field · imagery: the product and his own photo · signature: the ID card that swings from its lanyard
+ * axes: light/grotesk/orange · posture: full palette (sky field, leaf field, ink, orange signal) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: R, the ID card cramped short screens; its width now follows the screen height */
+:root{color-scheme:light;
+--color-paper:oklch(98.6% .006 205);--color-paper-2:oklch(95.4% .016 205);--color-rule:oklch(86% .022 210);
+--color-ink:oklch(25% .042 218);--color-ink-2:oklch(42% .035 218);--color-ink-hover:oklch(36% .055 218);--color-faint:oklch(80% .025 212);
+--color-sky:oklch(87.5% .062 216);--color-sky-2:oklch(94% .032 212);--color-sky-3:oklch(80% .083 220);
+--color-leaf:oklch(90% .078 160);--color-leaf-2:oklch(83% .098 160);
+--color-accent:oklch(70% .19 47);--color-accent-2:oklch(60% .175 44);--color-accent-ink:oklch(22% .04 47);--color-focus:oklch(45% .13 240);
+--color-blush:oklch(92% .04 25);--color-shade:oklch(25% .042 218 / .18);
+/* MeriGali's own colours */
+--color-rail:oklch(22% .006 90);--color-board:oklch(84% .172 90);--color-signal:oklch(52% .2 27);--color-line:oklch(72% .005 90);--color-heads:oklch(88% .032 235);
+--font-display:"Rethink Sans",system-ui,sans-serif;--font-body:"Rethink Sans",system-ui,sans-serif;
+--space-2xs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:40px;--space-2xl:64px;--space-3xl:96px;
+--pad-xs:clamp(8px,1vw,16px);--pad-s:clamp(16px,2vw,32px);--pad-m:clamp(24px,3.4vw,56px);--pad-l:clamp(64px,8.4vw,136px);--pad-xl:clamp(88px,12vw,192px);
+--text-xs:.8125rem;--text-sm:.9375rem;--text-md:1.0625rem;--text-lg:1.3125rem;--text-xl:1.75rem;
+--text-h3:clamp(2.125rem,4.5vw,4.5rem);--text-h2:clamp(2.625rem,6.6vw,6.25rem);--text-h1:clamp(4.75rem,15.6vw,15.5rem);
+--ease-out:cubic-bezier(.2,.8,.2,1);--ease-in-out:cubic-bezier(.65,0,.15,1);--dur-micro:120ms;--dur-short:220ms;--dur-open:800ms;
+--side:clamp(18px,4.4vw,72px)}
+*,::before,::after{box-sizing:border-box}
+html{overflow-x:clip;scrollbar-color:var(--color-ink) var(--color-sky-2)}::selection{background:var(--color-accent);color:var(--color-accent-ink)}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Anek Latin",Mukta,sans-serif;font-weight:700;line-height:1;margin:0;text-wrap:balance}
-h2{font-size:clamp(36px,5.6vw,72px);font-stretch:82%}
-p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%;height:auto}
-.in{max-width:1320px;margin:auto;padding-inline:max(4vw,16px);width:100%}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:6px 24px;border:0;background:var(--orange);color:var(--ink);font:700 18px Mukta,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
-.btn:hover{background:#ff9550}
-.act{font-weight:700;text-decoration:underline 3px var(--orange)}.act:hover{text-decoration-thickness:6px}
-.links{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
-:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-</style></head><body>
+body{margin:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.55 var(--font-body);font-synthesis:none;overflow-x:clip}
+h1,h2,h3,p{margin:0;min-width:0}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance;overflow-wrap:break-word}
+h2{font-size:var(--text-h2)}h3{font-size:var(--text-h3)}p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%;height:auto}button{font-family:var(--font-body);color:inherit}
+.links{display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-lg);align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:var(--space-2xs) var(--space-lg);border:0;border-radius:6px;background:var(--color-ink);color:var(--color-paper);font:600 var(--text-md)/1.2 var(--font-body);text-decoration:none;cursor:pointer;transition:background-color var(--dur-micro) var(--ease-out)}
+.btn:hover{background:var(--color-ink-hover)}.btn:active{transform:translateY(1px)}.btn:disabled{background:var(--color-rule);color:var(--color-ink-2);cursor:not-allowed}
+.act{font-weight:600;padding-block:var(--space-sm);text-decoration-thickness:2px}.act:hover{text-decoration-color:var(--color-accent-2)}.act:active{opacity:.7}
+:focus-visible{outline:3px solid var(--color-focus);outline-offset:3px;border-radius:2px}
+.fine{font-size:var(--text-xs);line-height:1.4;color:var(--color-ink-2)}
+.hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
-<style>
-header{background:var(--blue);overflow:hidden;position:relative}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding-block:14px;font-weight:600}
-.top nav{display:flex;gap:22px}.top a{padding-block:8px}
-.hero{position:relative;display:grid;align-items:end;min-height:min(66vh,48vw)}
-h1{font-size:min(20vw,292px);font-weight:800;font-stretch:75%;line-height:.79;letter-spacing:-.02em;padding-bottom:.17em;grid-area:1/1}
-h1 span{display:block}
-@supports (animation-timeline:scroll()){.live #n1,.live #n2{animation:part linear both;animation-timeline:scroll(root);animation-range:0 90vh}.live #n1{--to:-14vw}.live #n2{--to:14vw}@keyframes part{to{transform:translate3d(var(--to),0,0)}}}
-.me{grid-area:1/1;justify-self:end;width:min(41vw,590px);position:relative;margin-right:-3.5vw}
-.cells{position:relative;background:var(--ink);color:#fff}
-.cells .in{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:14px 48px;align-items:center;padding-block:20px}
-.cells b{display:block;font:600 22px/1.2 "Anek Latin",sans-serif}
-.cells .btn{justify-self:end}
-@media(max-width:900px){.cells .in{grid-template-columns:1fr 1fr}.cells .btn{justify-self:start}}
-@media(max-width:640px){.hero{min-height:0}h1{font-size:33vw;padding-bottom:0;margin-top:8px}.me{grid-area:2/1;justify-self:center;width:90vw;margin:-5vw 0 0}.cells .btn{grid-column:1/3}}
-.stamp{position:absolute;z-index:3;color:#fff;border:4px solid;outline:1.5px solid;outline-offset:3px;padding:8px 18px 5px;text-align:center;font:700 30px/1 "Anek Latin",sans-serif;font-stretch:80%;transform:rotate(-9deg);pointer-events:none;visibility:hidden;background:var(--ink)}
-.stamp small{display:block;font-size:17px;margin-top:3px}
-header .stamp{right:max(4vw,16px);bottom:112px}
-@media(max-width:640px){header .stamp{bottom:290px;font-size:24px}}
-.stamp.on{visibility:visible;animation:hit .22s cubic-bezier(.5,0,1,.6)}
-@keyframes hit{from{transform:rotate(-3deg) scale(2.1);opacity:0}}
-</style>
-<header>
-<div class="in top"><span>Full-stack developer, Meerut</span><nav aria-label="Main"><a href="#kaunsacareer">Projects</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></div>
-<div class="in hero"><h1><span id="n1">Abhinav</span><span id="n2">Pandey</span></h1><img class="me" src="abhinav.webp" width="885" height="930" alt="Abhinav Pandey in a black suit and orange lanyard"></div>
-<div class="cells"><div class="in"><div>Applying for<b>Software developer</b></div><div>Works at<b>Kaunsahostel, Greater Noida</b></div><div>Can join<b>Within 7 days</b></div><button class="btn" type="button" data-copy>Copy my email</button></div></div>
-<div class="stamp" aria-hidden="true">Email copied<small></small></div>
-</header>
+/* First screen: his ID photo's blue, edge to edge */
+header{position:relative;overflow:clip;background:var(--color-sky);min-height:clamp(500px,100svh,900px);display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) clamp(236px,31vw,440px);padding:0 var(--side);column-gap:4vw}
+nav{display:flex;gap:var(--space-lg);padding-block:var(--space-md);font-weight:600;margin-left:calc(-1*var(--space-xs))}nav a{padding:var(--space-sm) var(--space-xs);text-decoration:none}nav a:hover{text-decoration:underline 2px}nav a:active{opacity:.7}
+.who{grid-row:2;align-self:end;padding-bottom:var(--pad-m)}
+h1{font-size:var(--text-h1);letter-spacing:-.045em;line-height:.84;margin-left:-.05em}
+.who p{font-size:clamp(1.1875rem,1.9vw,1.75rem);line-height:1.3;max-width:24em;margin:var(--pad-m) 0 var(--space-lg)}
+.hang{grid-area:1/2/3/3;position:relative;perspective:1400px}
+#badge{position:absolute;inset:-40px 0 auto;transform-origin:50% 0;touch-action:pan-y;cursor:grab;user-select:none}#badge:active{cursor:grabbing}
+.strap{display:block;margin:auto;width:58%;height:clamp(112px,23svh,230px)}.strap path{fill:var(--color-accent)}.strap .bk{fill:var(--color-accent-2)}
+.clip{width:48px;height:32px;margin:calc(-1*var(--space-xs)) auto calc(-1*var(--space-sm));border:6px solid var(--color-ink);border-radius:8px;position:relative}
+.id{width:min(100%,calc((100svh - clamp(112px,23svh,230px) - 8px)*.64));margin:auto;position:relative;transform-style:preserve-3d;transition:transform var(--dur-open) var(--ease-in-out)}.flip .id{transform:rotateY(180deg)}
+.side{background:var(--color-paper);border-radius:20px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 24px 48px -20px var(--color-shade)}
+.ph{background:var(--color-leaf);padding:var(--space-lg) var(--space-sm) 0;position:relative}.ph::before{content:"";position:absolute;top:10px;left:50%;width:52px;height:8px;margin-left:-26px;border-radius:8px;background:var(--color-sky)}
+.ph img{width:86%;margin:auto;pointer-events:none}
+.id dl{margin:0;padding:var(--space-sm) var(--space-md);display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 var(--space-md);font-size:clamp(.8125rem,1.15vw,1rem);line-height:1.5}.id dt{color:var(--color-ink-2)}.id dd{margin:0;font-weight:700;text-align:right}
+.rear{position:absolute;inset:0;transform:rotateY(180deg);background:var(--color-ink);color:var(--color-paper);display:flex;flex-direction:column}.rear div{flex:1;padding:var(--pad-s);display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-xs);overflow:hidden}
+.rear b{font:700 clamp(1.25rem,2.1vw,2rem)/1.14 var(--font-display);letter-spacing:-.03em}.rear p{font-size:clamp(.8125rem,1.15vw,1rem);line-height:1.4}
+.turn{display:block;width:100%;min-height:44px;border:0;background:var(--color-paper-2);color:var(--color-ink);font:600 clamp(.875rem,1.2vw,1.0625rem)/1.2 var(--font-body);cursor:pointer;transition:background-color var(--dur-micro) var(--ease-out)}.turn:hover{background:var(--color-leaf-2)}.turn:active{opacity:.8}.turn:focus-visible{outline-offset:-4px}
+.live h1{animation:rise .7s var(--ease-out) backwards}@keyframes rise{from{opacity:0;transform:translateY(8px)}}
 
-<main>
-<style>
-.said{padding-block:clamp(64px,11vw,170px) clamp(40px,6vw,90px)}
-.said blockquote{margin:0;font:600 clamp(38px,7.6vw,112px)/.98 "Anek Latin",sans-serif;font-stretch:84%;max-width:15ch}
-.said p{font-size:20px;margin-top:26px}
-/* scene 1: real cut-offs roll past a rank. Plays once on arrival, then the visitor controls it */
-.scene{position:relative}
-.stage{position:relative;height:min(100svh,860px);min-height:560px;overflow:hidden}
-#rankscene .stage{background:var(--blue)}
-#rankscene .in{height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 5vw}
-.rk{align-self:center;position:relative}
-.rk .q{font:600 24px/1.2 "Anek Latin",sans-serif}
-.rk output{display:block;font:800 clamp(88px,17vw,260px)/.86 "Anek Latin",sans-serif;font-stretch:75%;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:10px 0 8px -.02em}
-.rk #sum{font-size:20px;min-height:3.1em;max-width:30ch}
-.rk input{appearance:none;-webkit-appearance:none;width:100%;max-width:440px;height:44px;background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;margin:6px 0 4px;cursor:grab}
-.rk input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:40px;background:var(--orange);border:3px solid var(--ink)}
-.rk input::-moz-range-thumb{width:20px;height:34px;border-radius:0;background:var(--orange);border:3px solid var(--ink)}
-.pick{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}.pick button{min-height:44px;padding:2px 16px;border:var(--line) var(--ink);background:none;color:var(--ink);font:700 16px Mukta,sans-serif;cursor:pointer}.pick button:hover{background:var(--ink);color:#fff}
-.rk small{display:block;font-size:14px;line-height:1.4;max-width:50ch}
-.tape{contain:strict;position:relative;height:100%;background:#fff;overflow:hidden}
-.tape ol{list-style:none;margin:0;padding:0;will-change:transform}
-.tape li{height:62px;display:grid;grid-template-columns:minmax(0,1fr) auto 74px;gap:0 16px;align-items:center;padding-inline:20px;border-bottom:1px solid #ccc;line-height:1.15}
-.tape li b{font:600 20px/1.1 "Anek Latin",sans-serif}.tape li i{font-style:normal;font-variant-numeric:tabular-nums}
-.tape li em{font-style:normal;font-weight:700;text-align:right}
-.tape .no{color:#8b8b8b}.tape .no b{text-decoration:line-through}
-.cut{position:absolute;left:0;right:0;top:40%;height:4px;background:var(--orange)}
-.cut span{position:absolute;right:0;bottom:4px;background:var(--orange);padding:3px 12px 1px;font-weight:700;font-size:15px}
-@media(max-width:760px){#rankscene .in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px;padding-inline:0}.rk{padding:16px 16px 0}.rk output{font-size:25vw;margin:2px 0}.rk .q{font-size:20px}.rk #sum{font-size:16px;max-width:none;min-height:0}.rk input{max-width:none;margin:0}.pick{margin:0 0 6px}.rk small{font-size:13px}.tape li{height:52px;padding-inline:16px;font-size:15px}.tape li b{font-size:18px}}
-</style>
-<section id="kaunsacareer"><div class="in said"><blockquote>“I was a student once, and I faced all these problems.”</blockquote><p>One of them: your rank is out, and you don't know which college it can get you. So I built KaunsaCareer.</p></div>
-<div class="scene" id="rankscene"><div class="stage"><div class="in">
-<div class="rk"><label class="q" for="rank">If your JEE Main rank is</label><output id="num" for="rank">14,500</output><p id="sum"></p><input id="rank" type="range" min="0" max="1000" value="400"><div class="pick"><button type="button" data-rank="5000">5,000</button><button type="button" data-rank="14500">14,500</button><button type="button" data-rank="30000">30,000</button></div><small>Real JoSAA 2025 round 6 closing ranks and KaunsaCareer's own rule, for general category seats outside your home state.</small></div>
-<div class="tape"><ol id="tape"></ol><div class="cut"><span>Your rank</span></div></div>
-</div></div></div>
+/* Shelf: three files on top of each other, moved only by transform */
+.hd{padding:var(--pad-l) var(--side) var(--pad-m)}
+#shelf{--cw:clamp(60px,7.6vw,120px);--h:clamp(450px,100svh - 48px,720px);container-type:inline-size;position:relative;height:var(--h);overflow:clip}
+.st{position:absolute;inset:0 auto 0 0;width:calc(100cqi - var(--cw)*2);background:var(--b);transform:translateX(calc(var(--n)*var(--cw)));transition:transform var(--dur-open) var(--ease-in-out)}
+.st.after{transform:translateX(calc(100cqi - (3 - var(--n))*var(--cw)))}
+#gali{--n:0;--b:var(--color-sky)}#kaunsacareer{--n:1;--b:var(--color-leaf)}#abhi{--n:2;--b:var(--color-sky-3)}
+.name{position:absolute;inset:0 auto 0 0;width:var(--cw);z-index:2;border:0;background:none;cursor:pointer;display:flex;align-items:center;writing-mode:vertical-rl;rotate:180deg;font:800 clamp(1.875rem,4.2vw,4rem)/1 var(--font-display);letter-spacing:-.03em;padding:var(--space-lg) 0;transition:opacity var(--dur-short) var(--ease-out) .3s}
+.name::after{content:"";width:22px;height:22px;margin-inline-start:auto;background:linear-gradient(currentColor,currentColor) center/22px 4px no-repeat,linear-gradient(currentColor,currentColor) center/4px 22px no-repeat;transition:transform var(--dur-short) var(--ease-out)}.name:hover::after{transform:rotate(90deg)}.name:active{opacity:.7}.name:focus-visible{outline-offset:-8px}
+.open .name{opacity:0;pointer-events:none;transition:opacity var(--dur-micro)}
+.inside{position:absolute;inset:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) minmax(0,1.2fr);opacity:0;transition:opacity var(--dur-short)}.open .inside{opacity:1;transition:opacity .4s .3s}
+.tx{padding:var(--pad-m);display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-md)}
+.tx p{font-size:clamp(1rem,1.3vw,1.1875rem);line-height:1.5;max-width:36ch;margin-bottom:var(--space-md)}
+.demo{background:var(--color-paper);display:flex;flex-direction:column;overflow:hidden}
+/* MeriGali: the app's own stations in one strip */
+.view{flex:1;overflow:hidden;position:relative;container-type:size;background:var(--color-heads)}.view img{position:absolute;bottom:0;left:0;height:auto;max-width:none;width:calc(max(100cqw,100cqh*1.792)*5);transform:translateX(calc(var(--at,0)*-20%));transition:transform 1.3s var(--ease-in-out)}
+.boards{background:var(--color-rail);padding:0 var(--space-sm) var(--space-sm)}.track{position:relative;height:28px;margin:0 9%;container-type:inline-size}.track::before{content:"";position:absolute;inset:11px 0;border-block:2px solid var(--color-line)}.track i{position:absolute;top:6px;left:-17px;width:34px;height:16px;border-radius:6px;background:var(--color-signal);box-shadow:0 0 0 2px var(--color-paper);transform:translateX(calc(var(--at,0)*25cqi));transition:transform 1.3s var(--ease-in-out)}
+.boards div:last-child{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space-2xs)}.boards button{min-height:46px;padding:0;border:0;border-radius:3px;background:var(--color-board);color:var(--color-rail);font:700 clamp(.75rem,1.2vw,1.0625rem)/1 var(--font-body);letter-spacing:-.01em;cursor:pointer;transition:background-color var(--dur-micro)}.boards button:hover,.boards [aria-pressed=true]{background:var(--color-paper)}.boards button:active{opacity:.8}.boards button:focus-visible{outline-color:var(--color-sky-3)}
+.fare{display:flex;justify-content:space-between;align-items:center;gap:var(--space-md);padding:var(--space-sm) var(--pad-s);line-height:1.3;font-size:var(--text-sm);font-weight:600}.fare b{font:800 clamp(1.75rem,3.2vw,3.125rem)/1 var(--font-display);letter-spacing:-.03em;white-space:nowrap}.fare small{display:block;font-size:var(--text-xs);font-weight:400;color:var(--color-ink-2)}
+/* KaunsaCareer: the rank slider */
+#kaunsacareer .demo{padding:var(--pad-m);justify-content:center}
+.q{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-sm);font-weight:600}.q output{font:800 clamp(2.625rem,6.6vw,6.5rem)/1 var(--font-display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#rank{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0 0 var(--space-xs);background:linear-gradient(var(--color-ink),var(--color-ink)) center/100% 4px no-repeat;cursor:grab}#rank::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--color-accent);box-shadow:0 0 0 4px var(--color-paper)}#rank::-moz-range-thumb{width:28px;height:28px;border:0;border-radius:50%;background:var(--color-accent)}
+.mix{display:flex;gap:var(--space-2xs);height:clamp(60px,11svh,96px)}.mix div{flex:1 1 0;min-width:62px;padding:var(--space-xs) var(--space-sm);font-size:var(--text-xs);line-height:1.2;border-radius:4px}.mix b{display:block;font:800 clamp(1.375rem,2.2vw,2rem)/1.1 var(--font-display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.mix .s{background:var(--color-leaf)}.mix .l{background:var(--color-sky)}.mix .r{background:var(--color-paper-2)}
+.near{list-style:none;margin:var(--space-sm) 0;padding:0}.near li{display:grid;grid-template-columns:minmax(0,1fr) auto 52px;gap:var(--space-sm);padding:var(--space-xs) 0;border-top:1px solid var(--color-rule);font-size:var(--text-sm);line-height:1.35}.near li:first-child{border:0}.near b{text-align:right}.near i{font-style:normal;font-variant-numeric:tabular-nums}.near span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Abhi: saved replies */
+.heads{flex:1 1 0;min-height:0;overflow:hidden;background:var(--color-heads)}.heads img{width:100%;height:100%;object-fit:contain;transform:scale(1.14)}
+.chat{flex:none;padding:var(--space-md) var(--pad-s);display:grid}.talk{grid-area:1/1;display:flex;flex-direction:column;gap:var(--space-xs);visibility:hidden}.talk.now{visibility:visible}.talk>div{max-width:90%;padding:var(--space-sm) var(--space-md);border-radius:16px;font-size:clamp(.9375rem,1.25vw,1.125rem);line-height:1.38}
+.you{align-self:flex-end;background:var(--color-ink);color:var(--color-paper);border-end-end-radius:3px}.abhi{align-self:flex-start;background:var(--color-blush);border-end-start-radius:3px}
+.asks{flex:none;display:flex;flex-wrap:wrap;gap:var(--space-2xs);padding:0 var(--pad-s) var(--space-sm)}.asks button{min-height:44px;padding:var(--space-2xs) var(--space-sm);border:0;border-radius:6px;background:var(--color-paper-2);font:600 var(--text-sm)/1.15 var(--font-body);cursor:pointer;transition:background-color var(--dur-micro)}.asks button:hover{background:var(--color-sky)}.asks button:active{opacity:.8}.asks [aria-pressed=true],.asks [aria-pressed=true]:hover{background:var(--color-ink);color:var(--color-paper)}
+.src{flex:none;padding:0 var(--pad-s) var(--space-md)}
+@keyframes say{from{opacity:0}}.live .talk.now .you{animation:say .25s backwards}.live .talk.now .abhi{animation:say .45s .6s backwards}
 
-<style>
-#shot{padding-block:clamp(56px,8vw,120px);overflow:clip}
-@supports (animation-timeline:view()){.live .frame{view-timeline:--f}.live #shotimg,.live #shotph{animation:grow linear both;animation-timeline:--f;animation-range:entry 0% cover 48%}.live #shotph{animation-name:rise}@keyframes grow{from{transform:scale(.68)}}@keyframes rise{from{transform:translate3d(0,45%,0)}}}
-#shot .big{width:100%;border:var(--line) var(--ink);transform-origin:50% 100%}
-.frame{position:relative}
-.frame .ph{position:absolute;right:4%;bottom:-9%;width:19%;border:var(--line) var(--ink)}
-.facts{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:22px 6vw;margin-top:clamp(56px,9vw,130px);align-items:start}
-.facts p+p{margin-top:14px}.facts .links{margin-top:22px}
-@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}.frame .ph{width:30%;bottom:-24%}.facts{margin-top:32vw}}
-</style>
-<div id="shot"><div class="in"><div class="frame"><img class="big" id="shotimg" src="predictor-desktop.webp" width="1800" height="1165" alt="KaunsaCareer's predictor at rank 14,500, listing 103 results marked Safe, Likely or Reach"><img class="ph" id="shotph" src="predictor-phone.webp" width="640" height="1313" alt="The same results on a phone"></div>
-<div class="facts"><h2>1,628 cut-offs, 73 colleges, one website</h2><div><p>KaunsaCareer also has a college list, student communities, a jobs board and paid counselling.</p>
-<p>Each of its 17 database tables has row-level security, so students can only open their own records. Razorpay payments are confirmed by webhook, so a booking is saved even if the tab closes.</p>
-<p>Next.js, TypeScript, Supabase, Tailwind CSS</p><div class="links"><a class="btn" href="https://kaunsacarrer.vercel.app">Open KaunsaCareer</a><a class="act" href="https://github.com/Abhinav0919/Kaunsacarrer">Read its code</a></div></div></div></div></div>
-</section>
+/* Two shops: a name board, and a shutter that rolls up behind it */
+#small{padding:var(--pad-l) var(--side) 0}#small h2{margin-bottom:var(--pad-m)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--pad-s)}
+.box{position:relative;height:640px;overflow:hidden;border-radius:6px;background:var(--color-paper-2)}
+#food{--c:var(--color-leaf);--c2:var(--color-leaf-2)}#real{--c:var(--color-sky);--c2:var(--color-sky-3)}
+.sign{position:relative;z-index:3;height:92px;padding:0 var(--pad-s);display:flex;align-items:center;justify-content:space-between;gap:var(--space-sm);background:var(--color-ink);color:var(--color-paper)}.sign h3{font-size:clamp(2rem,3.9vw,3.75rem)}
+.sign button{flex:none;min-height:44px;padding:0 var(--space-xs);border:0;background:none;color:inherit;font:600 var(--text-md)/1 var(--font-body);text-decoration:underline 2px;text-underline-offset:5px;cursor:pointer}.sign button:hover{color:var(--color-leaf)}.sign button:active{opacity:.7}.sign button:focus-visible{outline-color:var(--color-paper)}
+.shut{position:absolute;inset:92px 0 0;z-index:2;cursor:pointer;background:repeating-linear-gradient(var(--c) 0 25px,var(--c2) 25px 28px);transition:transform .9s var(--ease-in-out)}.shut::after{content:"";position:absolute;left:50%;bottom:28px;width:132px;height:14px;margin-left:-66px;border-radius:7px;background:var(--color-ink)}
+.box:not(.open) .shut:hover{transform:translateY(-28px)}.open .shut{transform:translateY(-101%)}.box:not(.open) .in2{visibility:hidden}
+.in2{height:548px;padding:var(--pad-s);display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-sm)}.in2 p{font-size:var(--text-md);line-height:1.45;margin-bottom:var(--space-sm)}.in2 .q2{font:800 var(--text-xl)/1.1 var(--font-display);letter-spacing:-.035em;margin:0 0 var(--space-xs)}
+.bars{position:relative;height:136px}.bars svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--color-ink)}.bars .dim{opacity:.14}.bars .full{clip-path:inset(0)}.bars i{position:absolute;inset:-8px 0;border-right:4px solid var(--color-accent)}
+.dig{display:flex;justify-content:space-between;font-weight:600;margin:var(--space-xs) 0 var(--space-sm);font-variant-numeric:tabular-nums}.in2 .of{margin-bottom:var(--space-xs)}
+.got{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2xs)}.got span{background:var(--color-leaf);border-radius:4px;padding:var(--space-xs) var(--space-sm);font-weight:600;font-size:var(--text-sm)}
+.sc{font:800 clamp(5rem,8.6vw,7.5rem)/.9 var(--font-display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.vd{font-size:var(--text-lg);font-weight:600;margin:var(--space-2xs) 0 var(--space-lg)}
+.zone{position:relative;display:grid;grid-template-columns:30fr 40fr 30fr;gap:var(--space-2xs);font-size:var(--text-xs);font-weight:600;line-height:1.3;margin-bottom:var(--space-md)}.zone span{padding-top:28px;position:relative}.zone span::before{content:"";position:absolute;inset:0 0 auto;height:20px;border-radius:3px;background:var(--color-leaf-2)}.zone span:nth-child(2)::before{background:var(--color-sky)}.zone span:nth-child(3)::before{background:var(--color-ink-2)}.zone i{position:absolute;top:-8px;left:0;width:37%;height:36px;border-right:5px solid var(--color-accent)}
+.chk{display:flex;justify-content:space-between;gap:var(--space-sm);border-top:1px solid var(--color-rule);padding:var(--space-xs) 0;line-height:1.35;font-size:var(--text-sm)}.chk b{text-align:right}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}@keyframes wipe{from{clip-path:inset(0 100% 0 0)}}@keyframes scan{from{transform:translateX(-100%)}}
+.live .box:not(.go) :is(.got span,.bars .full,.bars i){visibility:hidden}.live .box:not(.go) .zone i{transform:translateX(-100%)}
+.live .go .got span{animation:pop .4s calc(var(--d)*1s) var(--ease-out) backwards}.live .go .full{animation:wipe 1.6s .2s linear backwards}.live .go .bars i{animation:scan 1.6s .2s linear backwards}.live .go .zone i{animation:scan 1.6s .2s var(--ease-out) backwards}
 
-<style>
-/* scene 2: what Abhi does with a question */
-#abhi{background:var(--ink);color:#fff}
-#abhi .hd{padding-block:clamp(60px,9vw,130px) clamp(24px,4vw,50px)}
-#abhi h2{font-size:clamp(50px,11vw,168px);font-stretch:75%;line-height:.86}
-#abhi .hd p{font-size:20px;margin:24px 0}
-.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 7vw;align-items:center;padding-bottom:clamp(60px,9vw,130px)}
-.pan{display:grid;gap:16px}
-.ask{background:#fff;color:var(--ink);padding:14px 18px;font:600 clamp(20px,2.3vw,28px)/1.2 "Anek Latin",sans-serif}
-.notes{position:relative;height:354px}
-.nt{position:absolute;inset:0 0 auto;height:50px;border:var(--line) #777;padding:0 16px;display:flex;align-items:center;justify-content:space-between;transform:translateY(calc(var(--a)*59px));transition:transform .55s cubic-bezier(.3,0,.1,1),opacity .4s,background .3s,color .3s,border-color .3s}
-.nt i{font-style:normal;opacity:0;transition:opacity .3s}
-.pan[data-s="2"] .pv,.pan[data-s="3"] .pv,.pan[data-s="4"] .pv{background:#3a3a3a;color:#3a3a3a;border-color:#3a3a3a}
-.pan[data-s="2"] .pv i,.pan[data-s="3"] .pv i,.pan[data-s="4"] .pv i{opacity:1;color:#fff}
-.pan[data-s="3"] .nt,.pan[data-s="4"] .nt{transform:translateY(calc(var(--b)*59px));opacity:.35}
-.pan[data-s="3"] .top3,.pan[data-s="4"] .top3{opacity:1;background:var(--blue);color:var(--ink);border-color:var(--blue)}
-.mods{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.mods span{border:var(--line) #777;padding:10px 16px;transition:background .3s,color .3s;position:relative}
-.pan[data-s="4"] .m1{color:#999;text-decoration:line-through}.pan[data-s="4"] .m2{background:#fff;color:var(--ink);font-weight:700}
-.steps{list-style:none;margin:0;padding:0}
-.steps li{border-top:var(--line) #555;padding:16px 0 18px;position:relative;color:#b5b5b5;transition:color .4s}
-.steps li.on{color:#fff}
-.steps button{all:unset;cursor:pointer;display:block;font:700 clamp(25px,2.7vw,38px)/1.05 "Anek Latin",sans-serif;font-stretch:85%}
-.steps button:focus-visible{outline:3px solid #fff;outline-offset:4px}.steps p{font-size:17px;margin-top:6px}
-.steps li::before{content:"";position:absolute;top:-2px;left:0;width:100%;height:4px;background:var(--orange);transform:scaleX(0);transform-origin:0 50%}
-.steps li.on::before{transform:none}.steps.play li.on::before{animation:fill 2.8s linear}
-@keyframes fill{from{transform:scaleX(0)}}
-@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}.pan{gap:10px}.notes{height:226px}.nt{height:32px;font-size:14px;transform:translateY(calc(var(--a)*38px))}.pan[data-s="3"] .nt,.pan[data-s="4"] .nt{transform:translateY(calc(var(--b)*38px))}.mods span{padding:5px 12px;font-size:15px}.ask{padding:9px 14px}}
-</style>
-<section id="abhi"><div class="in"><div class="hd"><h2>Abhi answers when I'm asleep</h2><p>Abhi is my AI twin. It learned how I write, and it replies to visitors from my own notes and PDFs.</p><a class="btn" href="https://abhi-orcin.vercel.app">Talk to Abhi</a></div>
-<div class="ab"><div><div class="pan" id="pan" data-s="1" aria-hidden="true"><div class="ask">What have you built with React?</div><div class="notes" id="notes"></div><div class="mods"><span class="m1">First model</span><span class="m2">Backup model</span></div></div></div>
-<ol class="steps" id="steps">
-<li><button type="button">You ask it something</button><p>Each visitor gets a limited number of messages an hour, so one person can't use up the quota.</p></li>
-<li><button type="button">My private notes get locked</button><p>Owner and visitor access are separate. Anything private never reaches a visitor's chat.</p></li>
-<li><button type="button">The useful notes come to the top</button><p>Gemini function calling saves facts, and a ranked search picks only the ones that fit your question.</p></li>
-<li><button type="button">If a model is slow, another one answers</button><p>It switches by itself when a model is slow or over its quota. Built with JavaScript, Node.js, Gemini API, Redis and Vercel.</p></li></ol></div></div></section>
+/* One sentence that opens */
+#work{padding:var(--pad-xl) var(--side)}
+#story{font:800 clamp(1.8125rem,5.7vw,5.75rem)/1.1 var(--font-display);letter-spacing:-.03em;max-width:1500px}
+#story span{color:var(--color-faint);transition:color .35s}#story .lit{color:var(--color-ink)}
+#story button{border:0;font:inherit;letter-spacing:inherit;cursor:pointer;background:var(--color-leaf);padding:0 .16em .04em;border-radius:.12em;text-align:start;transition:background-color var(--dur-micro)}#story button:nth-of-type(even){background:var(--color-sky)}#story button::after{content:"\a0+";font-weight:500}#story button[aria-expanded=true]::after{content:"\a0\2212"}#story button:hover{background:var(--color-leaf-2)}#story button:active{opacity:.8}#story button span{color:var(--color-ink)}
+#story i{font:500 clamp(1.0625rem,1.7vw,1.5rem)/1.45 var(--font-body);letter-spacing:0;display:block;width:fit-content;max-width:34em;margin:var(--space-md) 0 var(--space-lg);padding-left:var(--space-lg);color:var(--color-ink)}#story i[hidden]{display:none}.live #story i{animation:pop .4s var(--ease-out)}
+.tip{margin-top:var(--space-xl);color:var(--color-ink-2)}
 
-<style>
-/* scene 3: a sideways gallery the visitor moves; the page itself never gets held */
-#strip{padding-block:clamp(56px,8vw,110px)}
-.bar{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:end;justify-content:space-between;margin-bottom:32px}
-.arrows{display:flex;gap:10px}.arrows .btn{min-width:64px;justify-content:center}.arrows .btn:disabled{background:#ddd;color:#6b6b6b;cursor:default}
-.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;--g:max(4vw,16px,calc((100vw - 1320px)/2 + 4vw));padding-inline:var(--g);scroll-padding-inline:var(--g)}
-.track::-webkit-scrollbar{display:none}
-.pn{flex:none;width:min(84vw,1180px);scroll-snap-align:start;overflow:clip;padding:clamp(24px,4vw,56px);display:grid;grid-template-rows:auto 1fr auto;gap:26px;min-height:min(84svh,740px)}
-.pn h2{font-size:clamp(42px,7vw,100px);font-stretch:75%;line-height:.86}
-.pn .ft{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between}.pn .ft p{font-size:19px;max-width:48ch}
-.viz{align-self:center;width:100%}
-#food{background:#ebebeb}#gali{background:var(--blue)}#real{background:var(--ink);color:#fff}
-.bars{position:relative;height:clamp(150px,36vh,360px)}
-.bars svg{position:absolute;inset:0;width:100%;height:100%}
-.bars .dim{opacity:.13}.bars .full{transition:clip-path 1.9s cubic-bezier(.45,0,.2,1)}.live .pn:not(.go) .full{clip-path:inset(0 100% 0 0)}.bars .full{clip-path:inset(0)}
-.bars i{position:absolute;inset:-14px 0;border-right:5px solid var(--orange);transform:translateX(0);transition:transform 1.9s cubic-bezier(.45,0,.2,1)}.live .pn:not(.go) .bars i{transform:translateX(-100%)}
-.code{font:600 clamp(24px,4vw,48px)/1 "Anek Latin",sans-serif;letter-spacing:.14em;margin-top:22px;font-variant-numeric:tabular-nums}
-.rt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:end;margin-bottom:clamp(26px,5vh,54px);font:600 clamp(21px,3.2vw,46px)/1.15 "Anek Latin",sans-serif}
-.rt b{font-size:clamp(36px,8vw,116px);font-stretch:78%;line-height:.9}
-.rt i{grid-column:1/3;height:14px;margin-top:8px;background:var(--ink);transform-origin:0 50%;transform:scaleX(var(--w));transition:transform 1.5s cubic-bezier(.2,.7,.2,1)}.rt+.rt i{transition-delay:.25s}.live .pn:not(.go) .rt i{transform:scaleX(0)}
-.ruler{position:relative;height:clamp(150px,34vh,300px);border-bottom:4px solid;max-width:none;display:grid;grid-template-columns:30fr 40fr 30fr}
-.ruler span{border-left:2px solid;padding:0 10px;font-weight:600;font-size:clamp(15px,1.7vw,21px);line-height:1.2}.ruler span:last-of-type{border-right:2px solid}
-.ruler b{display:block;font-stretch:78%;font:700 clamp(32px,8vw,116px)/1 "Anek Latin",sans-serif}
-@media(max-width:640px){.ruler span{padding:0 5px}.ruler b{font-size:25px;white-space:nowrap}}
-.ruler i{position:absolute;bottom:-14px;left:0;height:46%;width:82%;border-right:9px solid var(--orange);transform:translateX(0);transition:transform 1.9s cubic-bezier(.3,1.35,.5,1)}.live .pn:not(.go) .ruler i{transform:translateX(-100%)}
+/* The letter */
+#contact{background:var(--color-leaf);padding:var(--pad-l) var(--side);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--space-xl) var(--pad-m);align-items:center;overflow:clip}
+#contact .ask2{font-size:var(--text-lg);line-height:1.4;margin-top:var(--space-lg)}
+#days{list-style:none;margin:var(--space-md) 0 var(--pad-m);padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--space-2xs)}
+#days button{width:100%;border:0;border-radius:4px;text-align:left;cursor:pointer;background:var(--color-paper);padding:var(--pad-xs);font:600 clamp(.8125rem,1.1vw,1.0625rem)/1.3 var(--font-body);transition:background-color var(--dur-micro)}#days button:hover{background:var(--color-sky)}#days button:active{opacity:.8}#days [aria-pressed=true],#days [aria-pressed=true]:hover{background:var(--color-accent);color:var(--color-accent-ink)}#days b{display:block;font:800 clamp(1.5rem,3.6vw,3.75rem)/1.05 var(--font-display);letter-spacing:-.035em}
+.mail{display:inline-block;font:700 clamp(1.0625rem,2.3vw,2.375rem)/1.15 var(--font-display);letter-spacing:-.03em;margin-bottom:var(--space-md);overflow-wrap:anywhere;text-decoration-thickness:2px}.mail:hover{text-decoration-color:var(--color-accent-2)}
+.post{height:clamp(430px,42vw,580px);position:relative;width:min(100%,560px);margin:auto}
+#env{position:absolute;inset:auto 0 0;height:56%;transform:translateY(-38%);transition:transform var(--dur-open) var(--ease-in-out)}#env.open{transform:none}
+#env>*{position:absolute}.bk{inset:0;background:var(--color-sky-3);border-radius:4px}
+.flap,.pocket{width:100%}.flap{inset:0 0 auto;height:62%;transform-origin:50% 0;z-index:4;overflow:visible;filter:drop-shadow(0 6px 8px var(--color-shade));transition:transform .5s ease-in,z-index 0s .25s}.flap path{fill:var(--color-sky)}.pocket{inset:0;height:100%;z-index:3;pointer-events:none}.pocket path{fill:var(--color-sky-2)}.open .flap{transform:scaleY(-1);z-index:1;filter:none}
+#letter{left:5%;right:5%;top:8%;height:130%;background:var(--color-paper);border-radius:4px;padding:var(--pad-s);z-index:2;clip-path:inset(0 0 40% 0);transition:transform .8s .4s var(--ease-out),clip-path .8s .4s}.open #letter{transform:translateY(-62%);clip-path:inset(0)}
+#letter p{font:700 clamp(1.25rem,1.9vw,1.8125rem)/1.25 var(--font-display);letter-spacing:-.03em;margin-bottom:var(--space-md)}#when{background:var(--color-leaf);padding:0 .15em}
+#seal{left:50%;top:62%;translate:-50% -50%;z-index:5;min-height:56px;padding:0 var(--space-lg);border:0;border-radius:28px;background:var(--color-accent);color:var(--color-accent-ink);font:700 var(--text-md)/1 var(--font-body);cursor:pointer;white-space:nowrap;transition:background-color var(--dur-micro)}#seal:hover{background:var(--color-paper)}#seal:active{opacity:.8}.open #seal{visibility:hidden}
+
+@media(min-width:761px) and (max-width:1100px){#kaunsacareer .demo{padding:var(--space-lg)}.inside .btn{padding-inline:var(--space-md)}.inside .links{column-gap:var(--space-md)}.near li{gap:var(--space-xs)}}
+@media(min-width:1700px){.inside{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}}
+@media(max-width:760px){
+header{grid-template:auto auto auto/minmax(0,1fr);min-height:0}nav{justify-content:space-between;margin-right:calc(-1*var(--space-xs))}
+.who{padding:var(--space-md) 0 0}h1{font-size:24.5vw}.hang{grid-area:3/1;height:548px;margin-top:var(--space-lg)}#badge{inset:-4px 0 auto}.strap{height:88px;width:150px}.id{width:264px}.id dl,.turn,.rear p{font-size:var(--text-sm)}.rear b{font-size:1.5rem}
+.hang::before{content:"";position:absolute;inset:-4px calc(50% - 88px) auto;height:8px;border-radius:4px;background:var(--color-ink);z-index:1}
+#shelf{--ch:64px;--oh:640px;height:calc(var(--ch)*2 + var(--oh))}
+.st{inset:0 0 auto;width:100%;height:var(--oh);transform:translateY(calc(var(--n)*var(--ch)))}.st.after{transform:translateY(calc(var(--oh) + (var(--n) - 1)*var(--ch)))}
+.name{inset:0 0 auto;width:100%;height:var(--ch);writing-mode:horizontal-tb;rotate:none;padding:0 var(--side);font-size:2rem}
+.inside{grid-template:auto minmax(0,1fr)/minmax(0,1fr)}.tx{padding:var(--space-lg) var(--side) var(--space-md);gap:var(--space-sm)}.tx p{font-size:var(--text-sm);line-height:1.45;margin-bottom:var(--space-sm)}.st .btn{min-height:46px}
+#kaunsacareer .demo{padding:var(--space-sm) var(--side)}.near li:nth-child(n+4){display:none}.mix{height:58px}.near{margin:var(--space-2xs) 0}.near li{grid-template-columns:minmax(0,1fr) auto 46px;gap:var(--space-xs)}
+.chat{padding:var(--space-sm) var(--side)}.talk>div{padding:var(--space-xs) var(--space-sm)}.asks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 var(--side) var(--space-xs)}.asks button{padding:var(--space-2xs)}.src{padding:0 var(--side) var(--space-sm)}.fare{padding:var(--space-sm) var(--side)}
+.pair{grid-template-columns:minmax(0,1fr)}.box{height:650px}.in2{height:558px}.sign h3{font-size:2.25rem}
+#contact{grid-template-columns:minmax(0,1fr)}.mail{font-size:4.8vw}.post{height:430px}#contact .links{column-gap:var(--space-md)}#days button{padding:var(--space-xs) var(--space-2xs)}
+}
+@media(max-width:380px){#shelf{--oh:700px}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 </style>
-<section id="strip" aria-labelledby="sm"><div class="in bar"><h2 id="sm">Three smaller ones you can open</h2><div class="arrows"><button class="btn" type="button" id="prev" aria-label="Back, previous project">Back</button><button class="btn" type="button" id="next" aria-label="Next project">Next</button></div></div><div class="track" id="track" tabindex="0" role="group" aria-label="Smaller projects, scrolls sideways">
-<article class="pn" id="food"><h2>KnowFood reads the packet for you</h2><div class="viz" aria-hidden="true"><div class="bars" id="bars"><i></i></div><div class="code">8901262151306</div></div><div class="ft"><p>Type a barcode and get the Nutri-Score, sugar, fat and ingredients. It handles wrong codes, missing products and lost internet.</p><div class="links"><a class="btn" href="https://abhinav0919.github.io/knowFood/">Open KnowFood</a><a class="act" href="https://github.com/Abhinav0919/knowFood">Code</a></div></div></article>
-<article class="pn" id="gali"><h2>MeriGali knows the auto fare</h2><div class="viz"><div class="rt"><span>Railway Station to Bus Stand</span><b>₹40–50</b><i style="--w:.6"></i></div><div class="rt"><span>Begumpul to Tejgarhi</span><b>₹60–70</b><i style="--w:1"></i></div></div><div class="ft"><p>Local information, fare estimates and shops for Meerut and two more cities. The fares above are the app's own estimates.</p><div class="links"><a class="btn" href="https://abhinav0919.github.io/Merigali/">Open MeriGali</a><a class="act" href="https://github.com/Abhinav0919/Merigali">Code</a></div></div></article>
-<article class="pn" id="real"><h2>KnowReal asks if the video is real</h2><div class="viz" aria-hidden="true"><div class="ruler"><span><b>0–30</b>likely real</span><span><b>31–69</b>not sure</span><span><b>70+</b>likely AI</span><i></i></div></div><div class="ft"><p>Upload a video, get a risk score and a plain verdict. It's still a demo: the score is simulated until I connect a real detector.</p><div class="links"><a class="btn" href="https://abhinav0919.github.io/Knowreal/">Open KnowReal</a><a class="act" href="https://github.com/Abhinav0919/Knowreal">Code</a></div></div></article>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('live')</script>
+</head><body>
+<header><nav aria-label="Main"><a href="#projects">Projects</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+<div class="who"><h1>Abhinav<br>Pandey</h1><p>I make web apps for students and for my city.</p><div class="links"><button class="btn" type="button" data-copy>Copy my email</button><a class="act" href="https://github.com/Abhinav0919/Portfolio/blob/main/client/public/resume/Abhinav_Pandey_Resume%201.pdf">Read my resume</a></div></div>
+<div class="hang"><div id="badge"><svg class="strap" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true"><path class="bk" d="M172 0h28L114 200H86z"/><path d="M0 0h28l86 200H86z"/></svg><div class="clip"></div><div class="id"><div class="side front"><div class="ph"><img src="abhinav.webp" width="885" height="930" alt="Abhinav Pandey in a black suit and orange lanyard" draggable="false"></div><dl><dt>Work</dt><dd>Full-stack developer</dd><dt>At</dt><dd>Kaunsahostel</dd><dt>City</dt><dd>Meerut</dd><dt>Can join</dt><dd>Within 7 days</dd></dl><button class="turn" type="button">Turn my card over</button></div><div class="side rear" inert><div><b>React, Next.js, Node.js, TypeScript, Express, Supabase, PostgreSQL, MongoDB, Java, Python</b><p>Final-year B.Tech in IT, Chaudhary Charan Singh University, Meerut</p></div><button class="turn" type="button">Back to my photo</button></div></div></div></div></header>
+<main><section id="projects"><div class="hd"><h2>Three apps I built</h2></div><div id="shelf">
+<article class="st open" id="gali"><button class="name" type="button" aria-expanded="false">MeriGali</button><div class="inside"><div class="tx"><h3>Take the train to a new city</h3><div><p>Pick one of five cities and get auto fares, food, famous shops and a plan for the hours you have. Shopkeepers can add their own shop. Made with Node.js, Express and SQLite.</p><div class="links"><a class="btn" href="https://merigali.vercel.app">Open MeriGali</a><a class="act" href="https://github.com/Abhinav0919/Merigali" aria-label="Code of MeriGali on GitHub">Code</a></div></div></div><div class="demo"><div class="view"><img src="stations.webp" width="3450" height="385" alt="Railway stations of Jaipur, Delhi, Meerut, Lucknow and Varanasi, drawn for MeriGali"></div><div class="boards"><div class="track" aria-hidden="true"><i></i></div><div><button type="button" data-city="0" aria-pressed="true">Jaipur</button><button type="button" data-city="1" aria-pressed="false">Delhi</button><button type="button" data-city="2" aria-pressed="false">Meerut</button><button type="button" data-city="3" aria-pressed="false">Lucknow</button><button type="button" data-city="4" aria-pressed="false">Varanasi</button></div></div><div class="fare" aria-live="polite"><span><span id="route"></span><small id="from"></small></span><b id="price"></b></div></div></div></article>
+<article class="st after" id="kaunsacareer"><button class="name" type="button" aria-expanded="false">KaunsaCareer</button><div class="inside"><div class="tx"><h3>Colleges you can get with your rank</h3><div><p>I was a student once, and I faced this problem. KaunsaCareer checks 8,306 cut-offs from 2026. It also has a college finder, an exam guide, student groups and a jobs board. Made with Next.js, TypeScript and Supabase.</p><div class="links"><a class="btn" href="https://kaunsacarrer.vercel.app">Open KaunsaCareer</a><a class="act" href="https://github.com/Abhinav0919/Kaunsacarrer" aria-label="Code of KaunsaCareer on GitHub">Code</a></div></div></div><div class="demo"><div class="q"><label for="rank">JEE Main rank</label><output id="num" for="rank">14,500</output></div><input id="rank" type="range" min="0" max="1000" value="400"><div class="mix"><div class="s"><b id="nS"></b>safe</div><div class="l"><b id="nL"></b>likely</div><div class="r"><b id="nR"></b>reach</div></div><ul class="near" id="near"></ul><p class="fine">JoSAA 2026 final round, general category, outside your home state.</p></div></div></article>
+<article class="st after" id="abhi"><button class="name" type="button" aria-expanded="false">Abhi</button><div class="inside"><div class="tx"><h3>Abhi answers when I’m asleep</h3><div><p>Abhi is my AI twin. It talks and thinks like me, in Hindi or English. For anything important, it asks you to check with the real me.</p><div class="links"><a class="btn" href="https://abhi-orcin.vercel.app">Talk to Abhi</a></div></div></div><div class="demo"><div class="heads"><img src="abhi-heads.webp" width="562" height="352" alt="Two heads made of layered paper: Abhinav in white and Abhi in red"></div><div class="chat" id="chat" aria-live="polite"></div><div class="asks"><button type="button" data-ask="0">Your work</button><button type="button" data-ask="1">Kya chal raha?</button><button type="button" data-ask="2">Are you real?</button></div><p class="src fine">Abhi’s own replies, saved on 25 December 2026.</p></div></div></article>
 </div></section>
+<section id="small"><h2>Two more, behind the shutters</h2><div class="pair">
+<article class="box" id="food"><div class="sign"><h3>KnowFood</h3><button class="word" type="button" aria-expanded="false">Open</button></div><div class="shut"></div><div class="in2"><div><div class="bars" id="bars" aria-hidden="true"><i></i></div><div class="dig" aria-hidden="true"><span>3</span><span>0</span><span>1</span><span>7</span><span>6</span><span>2</span><span>0</span><span>4</span><span>2</span><span>2</span><span>0</span><span>0</span><span>3</span></div><p class="of"><b>Nutella</b>, values for 100 g</p><div class="got"><span style="--d:1.7">Nutri-Score E</span><span style="--d:1.9">539 kcal</span><span style="--d:2.1">Sugar 56.3 g</span><span style="--d:2.3">Fat 30.9 g</span></div></div><div><p class="q2">It reads the packet for you</p><p>Type or scan a barcode. If the number is wrong, it can tell a typing mistake from a missing product.</p><div class="links"><a class="btn" href="https://abhinav0919.github.io/knowFood/">Open KnowFood</a><a class="act" href="https://github.com/Abhinav0919/knowFood" aria-label="Code of KnowFood on GitHub">Code</a></div></div></div></article>
+<article class="box" id="real"><div class="sign"><h3>KnowReal</h3><button class="word" type="button" aria-expanded="false">Open</button></div><div class="shut"></div><div class="in2"><div><div class="sc" id="score">37</div><div class="vd">Unclear (sample score)</div><div class="zone"><span>0 to 30<br>likely real</span><span>31 to 69<br>unclear</span><span>70+<br>likely AI</span><i></i></div><div class="chk"><span>AI label inside the file</span><b>Checked for real</b></div><div class="chk"><span>Detection score</span><b>Still a demo number</b></div></div><div><p class="q2">Is this video real?</p><p>Our final-year team project. I made the front end.</p><div class="links"><a class="btn" href="https://abhinav0919.github.io/Knowreal/">Open KnowReal</a><a class="act" href="https://github.com/Abhinav0919/Knowreal" aria-label="Code of KnowReal on GitHub">Code</a></div></div></div></article>
+</div></section>
+<section id="work"><p id="story">I taught <button aria-expanded="false">robotics</button><i hidden>One year at Robogic Technology, with hands-on kits.</i> for a year and <button aria-expanded="false">counselled students</button><i hidden>We Won Academy. Studies, careers, and a learning plan around each student’s goals.</i> for two. Then I made APIs <button aria-expanded="false">30% faster</button><i hidden>Backend intern, May to July 2026. I also wrote the REST APIs for an e‑commerce platform in Node.js.</i> at Orions IT Solutions. Now <button aria-expanded="false">100+ students</button><i hidden>Full-stack developer since September 2026. The chatbot listens to a hostel problem and suggests a better match.</i> use the chatbot I built at Kaunsahostel.</p><p class="tip">Tap a coloured word to read more.</p></section></main>
+<section id="contact"><div><h2>I can start within 7 days</h2><p class="ask2">Pick a date and the email to me gets written for you.</p><ol id="days" aria-label="Pick a start date"></ol><a class="mail" href="mailto:abhinavpandey19september@gmail.com">abhinavpandey19september@gmail.com</a><div class="links"><button class="btn" type="button" data-copy>Copy my email</button><a class="act" href="https://www.linkedin.com/in/abhinav-pandey19">LinkedIn</a><a class="act" href="https://github.com/Abhinav0919">GitHub</a></div>
+</div>
+<div class="post"><div id="env"><div class="bk"></div><svg class="flap" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h100L50 60z"/></svg><div id="letter" inert aria-live="polite"><p>Hi Abhinav,<br>Can you start with us on <span id="when"></span>?</p><a class="btn" id="send" href="#contact">Open this in my email</a></div><svg class="pocket" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L50 55L100 0V100H0z"/></svg><button id="seal" type="button">Open the letter</button></div></div></section>
 
-<style>
-#work{padding-block:clamp(64px,10vw,150px)}
-.wk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:44px 7vw;margin-top:44px}
-.wk h3{font-size:27px;margin-bottom:4px}.when{margin-bottom:6px;font-weight:600}
-.job{margin-bottom:40px}.fig{font:800 clamp(90px,15vw,220px)/.8 "Anek Latin",sans-serif;font-stretch:75%;letter-spacing:-.02em;display:block;margin-bottom:12px}
-.also .job{margin-bottom:24px}.also h3{font-size:22px}
-@media(max-width:820px){.wk{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="work"><div class="in"><h2>Before code, I counselled students for two years</h2>
-<div class="wk"><div>
-<div class="job"><span class="fig">100+</span><h3>students use the chatbot I built at Kaunsahostel</h3><p class="when">Full-stack developer, September 2026 to now</p><p>It listens to a student's hostel problem and suggests a better match. I also build features for the platform in React and Node.js, from the API to the screen.</p></div>
-<div class="job"><span class="fig">30%</span><h3>faster API responses at Orions IT Solutions</h3><p class="when">Backend intern, May to July 2026</p><p>I also wrote the REST APIs for an e-commerce platform from scratch in Node.js, through testing and release.</p></div></div>
-<div class="also">
-<div class="job"><h3>Student counsellor</h3><p>We Won Academy, two years. I advised on studies and careers, and made learning plans around each student's goals.</p></div>
-<div class="job"><h3>Robotics trainer</h3><p>Robogic Technology, one year of teaching with hands-on kits.</p></div>
-<div class="job"><h3>B.Tech, Information Technology</h3><p>Chaudhary Charan Singh University, Meerut. Started 2023, now in final year.</p></div>
-<div class="job"><h3>Also comfortable with</h3><p>Java and data structures, Python, SQL, PostgreSQL, MongoDB, Express, LangChain, OpenAI API</p></div>
-</div></div></div></section>
-</main>
-
-<style>
-#contact{background:var(--blue);padding-block:clamp(56px,8vw,120px);position:relative;overflow:hidden}
-#contact h2{font-size:clamp(50px,10vw,150px);font-stretch:75%;line-height:.86}
-.mail{display:block;margin:28px 0;font:700 clamp(20px,4.8vw,62px)/1.1 "Anek Latin",sans-serif;font-stretch:80%;overflow-wrap:anywhere}
-#contact .stamp{right:6%;bottom:34px}
-@media(max-width:640px){#contact .stamp{bottom:auto;top:10px;font-size:22px}}
-</style>
-<section id="contact"><div class="in"><h2>I can start within 7 days</h2>
-<a class="mail" href="mailto:abhinavpandey19september@gmail.com">abhinavpandey19september@gmail.com</a>
-<div class="links"><button class="btn" type="button" data-copy>Copy my email</button><a href="https://github.com/Abhinav0919/Portfolio/blob/main/client/public/resume/Abhinav_Pandey_Resume%201.pdf">Read my resume</a><a href="https://www.linkedin.com/in/abhinav-pandey19">LinkedIn</a><a href="https://github.com/Abhinav0919">GitHub</a></div></div>
-<div class="stamp" aria-hidden="true">Email copied<small></small></div></section>
-<p id="say" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
-
+<p id="say" class="hidden" role="status"></p>
 <script>{
 const $ = id => document.getElementById(id);
-const clamp = (n, a = 0, b = 1) => Math.min(b, Math.max(a, n));
-// "live" turns the scroll scenes on. People who ask for less motion get a still page.
-const live = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.documentElement.classList.toggle('live', live);
+// People who ask for less motion get a still page.
+const live = document.documentElement.classList.contains('live');
+// Counts a number from a to b, calling show() on every frame
+const running = {};
+function count(name, a, b, ms, show) {
+  cancelAnimationFrame(running[name]);
+  if (!live) return show(b);
+  const t0 = performance.now();
+  const step = now => { const t = Math.min(1, Math.max(0, now - t0) / ms); show(a + (b - a) * (1 - (1 - t) ** 3)); if (t < 1) running[name] = requestAnimationFrame(step); };
+  running[name] = requestAnimationFrame(step);
+}
 
-/* ---------- 1. The rank tape ---------- */
-// JoSAA 2025, round 6, general category: [college, branch, closing rank], sorted by rank
-const CUTOFFS = [["NIT Tiruchirappalli","CSE",1449],["NIT Karnataka, Surathkal","CSE",1827],["NIT Warangal","CSE",2409],["NIT Karnataka, Surathkal","AIDS",2650],["NIT Warangal","AIDS",2952],["NIT Karnataka, Surathkal","IT",3160],["NIT Warangal","MnC",3277],["NIT Tiruchirappalli","ECE",3283],["NIT Rourkela","CSE",3431],["NIT Karnataka, Surathkal","ECE",4347],["NIT Rourkela","AIDS",4448],["MNNIT Allahabad","CSE",4594],["NIT Warangal","ECE",5057],["NIT Calicut","CSE",5222],["MNIT Jaipur","CSE",5601],["NIT Tiruchirappalli","EEE",5637],["IIIT Allahabad","IT",6094],["VNIT Nagpur","CSE",6359],["MNIT Jaipur","AIDS",6491],["NIT Karnataka, Surathkal","EEE",6872],["NIT Delhi","AIDS",6896],["NIT Kurukshetra","CSE",7037],["NIT Delhi","CSE",7651],["NIT Warangal","EEE",7788],["IIIT Allahabad","ECE",8050],["SVNIT Surat","CSE",8130],["NIT Calicut","ECE",8314],["NIT Tiruchirappalli","Mechanical",8339],["NIT Kurukshetra","AIDS",8510],["MNNIT Allahabad","ECE",8532],["NIT Kurukshetra","IT",8600],["NIT Jamshedpur","CSE",8902],["MANIT Bhopal","CSE",9249],["ABV-IIITM Gwalior","CSE",9527],["IIIT Lucknow","AIDS",9562],["IIIT Lucknow","CSE",9580],["MNIT Jaipur","ECE",9667],["NIT Durgapur","CSE",9836],["VNIT Nagpur","ECE",10545],["SVNIT Surat","AIDS",10721],["NIT Delhi","ECE",10909],["NIT Jalandhar","CSE",11262],["IIIT Lucknow","IT",11416],["MNNIT Allahabad","EEE",11665],["ABV-IIITM Gwalior","MnC",11710],["NIT Calicut","EEE",11727],["NIT Tiruchirappalli","Chemical",11935],["NIT Karnataka, Surathkal","Mechanical",11950],["NIT Kurukshetra","ECE",12163],["NIT Hamirpur","CSE",12586],["NIT Silchar","CSE",12665],["NIT Jamshedpur","ECE",12868],["Punjab Engineering College","CSE",13234],["NIT Karnataka, Surathkal","Chemical",13477],["NIT Raipur","CSE",13559],["NIT Goa","CSE",13640],["NIT Durgapur","ECE",13888],["NIT Warangal","Mechanical",14037],["SVNIT Surat","ECE",14086],["MANIT Bhopal","ECE",14205],["NIT Jalandhar","IT",14615],["MNIT Jaipur","EEE",14665],["IIITDM Jabalpur","CSE",14787],["NIT Jalandhar","AIDS",14814],["NIT Patna","CSE",14996],["VNIT Nagpur","EEE",15125],["NIT Delhi","EEE",15718],["NIT Jalandhar","ECE",16180],["IIEST Shibpur","CSE",16765],["NIT Kurukshetra","EEE",17242],["NIT Tiruchirappalli","Civil",17304],["ABV-IIITM Gwalior","EEE",17366],["NIT Warangal","Chemical",17585],["NIT Andhra Pradesh","CSE",18183],["NIT Jamshedpur","EEE",18345],["NIT Uttarakhand","CSE",18491],["BIT Mesra","CSE",18711],["NIT Hamirpur","ECE",18733],["IIIT Naya Raipur","CSE",18851],["IIITDM Kancheepuram","CSE",19069],["SVNIT Surat","EEE",19406],["NIT Calicut","Mechanical",19452],["IIEST Shibpur","IT",19531],["NIT Puducherry","CSE",19758],["MNNIT Allahabad","Mechanical",19897],["NIT Durgapur","EEE",19972],["NIT Jalandhar","EEE",20115],["MNIT Jaipur","Mechanical",20213],["MANIT Bhopal","EEE",20770],["IIIT Pune","CSE",21029],["NIT Delhi","Mechanical",21049],["VNIT Nagpur","Mechanical",21612],["NIT Agartala","CSE",22013],["MNNIT Allahabad","Chemical",22469],["IIIT Guwahati","CSE",22739],["NIT Karnataka, Surathkal","Civil",22901],["IIEST Shibpur","ECE",22917],["NIT Meghalaya","CSE",24074],["NIT Kurukshetra","Mechanical",24753],["IIIT Vadodara","CSE",24840],["NIT Warangal","Civil",25239],["NIT Rourkela","Civil",25282],["NIT Hamirpur","EEE",25590],["NIT Srinagar","CSE",26171],["IIIT Sri City","CSE",26387],["NIT Sikkim","CSE",26616],["IIIT Bhopal","CSE",27095],["IIIT Pune","ECE",27380],["IIIT Kota","CSE",27400],["NIT Delhi","Civil",27647],["SVNIT Surat","Mechanical",27882],["SGSITS Indore","CSE",27947],["IIIT Tiruchirappalli","CSE",28335],["NIT Jamshedpur","Mechanical",28545],["IIIT Surat","CSE",28707],["IIIT Nagpur","CSE",29123],["NIT Durgapur","Mechanical",29158],["MANIT Bhopal","Mechanical",29613],["IIIT Kota","AIDS",30212],["NIT Arunachal Pradesh","CSE",30607],["IIEST Shibpur","EEE",30994],["JNU School of Engineering","CSE",31402],["MNNIT Allahabad","Civil",31589],["NIT Jalandhar","Mechanical",32249],["NIT Calicut","Civil",32686],["NIT Manipur","CSE",33098],["IIITDM Kurnool","CSE",33147],["IIIT Una","CSE",33468],["IIIT Bhubaneswar","CSE",33833],["MNIT Jaipur","Civil",35746],["NIT Hamirpur","Mechanical",36258],["NIT Kurukshetra","Civil",36367],["IIIT Kota","ECE",36737],["VNIT Nagpur","Civil",36904],["NIT Mizoram","CSE",37751],["IIIT Ranchi","CSE",38063],["IIEST Shibpur","Mechanical",39236],["NIT Nagaland","CSE",39594],["NIT Jamshedpur","Civil",40071],["IIIT Kottayam","CSE",40217],["NIT Durgapur","Civil",40941],["IIIT Dharwad","CSE",41121],["SVNIT Surat","Civil",41558],["MANIT Bhopal","Civil",42750],["NIT Jalandhar","Civil",43668],["IIIT Kalyani","CSE",44154],["IIIT Agartala","CSE",44304],["IIIT Bhagalpur","CSE",44476],["NIT Hamirpur","Civil",47577],["IIEST Shibpur","Civil",53728],["Shri Mata Vaishno Devi University","CSE",69474]];
-const LABEL = {AIDS: 'AI and data science', EEE: 'Electrical', MnC: 'Maths and computing'};
-const FIRST = 3, LAST = 140;               // rows the scene travels between
+/* ---------- 1. Rank slider ---------- */
+// JoSAA 2026, round 5 (final), general category, other-state and all-India seats: [college, branch, closing rank]
+const CUTOFFS = [["NIT Tiruchirappalli","CSE",1373],["NIT Karnataka, Surathkal","CSE",1954],["NIT Warangal","CSE",2581],["NIT Karnataka, Surathkal","AIDS",3060],["NIT Karnataka, Surathkal","IT",3088],["NIT Warangal","AIDS",3178],["NIT Tiruchirappalli","ECE",3285],["NIT Karnataka, Surathkal","AIDS",3371],["NIT Warangal","MnC",3606],["NIT Karnataka, Surathkal","ECE",3947],["NIT Rourkela","CSE",4266],["NIT Warangal","ECE",4623],["NIT Rourkela","MnC",4951],["IIIT Allahabad","IT",4969],["NIT Warangal","ECE",5127],["NIT Rourkela","AIDS",5138],["MNNIT Allahabad","CSE",5375],["IIIT Allahabad","IT",5420],["NIT Tiruchirappalli","EEE",5432],["NIT Rourkela","ECE",5456],["NIT Calicut","CSE",5769],["MNIT Jaipur","CSE",5868],["MNIT Jaipur","AIDS",6300],["MNNIT Allahabad","MnC",6553],["NIT Karnataka, Surathkal","EEE",6798],["NIT Delhi","AIDS",7022],["MNIT Jaipur","MnC",7039],["VNIT Nagpur","CSE",7419],["IIIT Allahabad","ECE",7804],["NIT Calicut","ECE",8179],["VNIT Nagpur","AIDS",8419],["NIT Warangal","EEE",8545],["NIT Delhi","CSE",8669],["NIT Kurukshetra","CSE",8701],["NIT Tiruchirappalli","Mechanical",8754],["NIT Warangal","EEE",8816],["ABV-IIITM Gwalior","CSE",8888],["MNNIT Allahabad","ECE",8904],["IIIT Lucknow","CSE",9175],["MNIT Jaipur","ECE",9309],["IIIT Lucknow","AIDS",9386],["SVNIT Surat","CSE",9517],["NIT Jamshedpur","CSE",9574],["VNIT Nagpur","MnC",9919],["NIT Rourkela","EEE",10108],["MANIT Bhopal","CSE",10512],["VNIT Nagpur","ECE",11029],["IIIT Lucknow","IT",11235],["NIT Kurukshetra","AIDS",11264],["IIIT Lucknow","CSE",11407],["SVNIT Surat","MnC",11626],["NIT Kurukshetra","IT",11668],["NIT Delhi","ECE",11803],["NIT Kurukshetra","AIDS",11824],["MNNIT Allahabad","EEE",11845],["NIT Calicut","EEE",12016],["NIT Durgapur","CSE",12281],["NIT Karnataka, Surathkal","Mechanical",12307],["NIT Kurukshetra","MnC",12323],["SVNIT Surat","AIDS",12657],["NIT Jamshedpur","ECE",13322],["NIT Tiruchirappalli","Chemical",13406],["NIT Jalandhar","CSE",13411],["VNIT Nagpur","ECE",13465],["NIT Hamirpur","CSE",13866],["NIT Kurukshetra","ECE",13924],["NIT Silchar","CSE",13993],["NIT Warangal","Mechanical",14049],["NIT Durgapur","MnC",14277],["NIT Rourkela","Mechanical",14593],["MNIT Jaipur","EEE",14833],["NIT Jalandhar","MnC",14960],["SVNIT Surat","ECE",14985],["Punjab Engineering College","CSE",15088],["NIT Karnataka, Surathkal","Chemical",15093],["NIT Jalandhar","AIDS",15141],["MANIT Bhopal","ECE",15284],["IIITDM Jabalpur","CSE",15371],["NIT Delhi","EEE",15419],["Punjab Engineering College","AIDS",15721],["SVNIT Surat","ECE",16256],["NIT Durgapur","ECE",16370],["VNIT Nagpur","EEE",16433],["NIT Raipur","CSE",16439],["NIT Kurukshetra","ECE",16501],["NIT Jalandhar","IT",16570],["NIT Goa","CSE",16638],["NIT Jalandhar","AIDS",16789],["Punjab Engineering College","MnC",16815],["Punjab Engineering College","AIDS",17061],["NIT Patna","CSE",17282],["NIT Jalandhar","ECE",17389],["NIT Hamirpur","MnC",17442],["ABV-IIITM Gwalior","EEE",17551],["NIT Jalandhar","ECE",17649],["NIT Raipur","IT",18583],["NIT Calicut","Mechanical",18652],["IIEST Shibpur","CSE",18799],["NIT Patna","AIDS",18895],["MNIT Jaipur","Mechanical",18965],["NIT Warangal","Chemical",18989],["NIT Hamirpur","ECE",19290],["IIITDM Jabalpur","ECE",19578],["NIT Jamshedpur","EEE",19619],["NIT Kurukshetra","EEE",19840],["NIT Puducherry","CSE",19869],["NIT Rourkela","Chemical",19887],["NIT Silchar","ECE",20008],["NIT Goa","ECE",20060],["NIT Tiruchirappalli","Civil",20111],["NIT Delhi","Mechanical",20132],["SVNIT Surat","EEE",20241],["IIIT Naya Raipur","CSE",20333],["IIITDM Kancheepuram","CSE",20654],["IIIT Pune","CSE",21116],["MANIT Bhopal","EEE",21581],["NIT Raipur","ECE",21605],["Punjab Engineering College","ECE",21759],["NIT Patna","ECE",21828],["NIT Durgapur","EEE",21927],["MANIT Bhopal","EEE",21998],["NIT Uttarakhand","CSE",22140],["NIT Jalandhar","EEE",22194],["NIT Andhra Pradesh","CSE",22225],["MNNIT Allahabad","Mechanical",22289],["IIEST Shibpur","MnC",22530],["Punjab Engineering College","ECE",22965],["IIIT Pune","AIDS",23047],["IIIT Sri City","CSE",23052],["IIITDM Kancheepuram","AIDS",23095],["IIEST Shibpur","IT",23126],["VNIT Nagpur","Mechanical",23449],["NIT Patna","ECE",23540],["NIT Karnataka, Surathkal","Civil",23975],["BIT Mesra","CSE",24247],["IIIT Naya Raipur","AIDS",24313],["NIT Agartala","CSE",24527],["IIIT Sri City","AIDS",25035],["MNNIT Allahabad","Chemical",25089],["BIT Mesra","AIDS",25122],["NIT Goa","EEE",25142],["NIT Calicut","Chemical",25183],["IIIT Guwahati","CSE",25246],["NIT Kurukshetra","Mechanical",25943],["NIT Puducherry","ECE",26110],["IIEST Shibpur","ECE",26196],["IIIT Pune","CSE",26227],["NIT Rourkela","Civil",26464],["NIT Warangal","Civil",26626],["NIT Hamirpur","EEE",26772],["MNIT Jaipur","Chemical",26818],["NIT Silchar","EEE",27014],["IIIT Pune","ECE",27027],["IIITDM Kancheepuram","ECE",27102],["NIT Patna","EEE",27263],["NIT Srinagar","CSE",27594],["IIIT Nagpur","AIDS",27872],["IIIT Tiruchirappalli","CSE",27913],["IIIT Surat","AIDS",28141],["NIT Raipur","EEE",28264],["NIT Uttarakhand","ECE",28521],["NIT Meghalaya","CSE",28662],["MANIT Bhopal","EEE",28857],["SVNIT Surat","Mechanical",28905],["NIT Jamshedpur","Mechanical",28909],["IIIT Nagpur","CSE",29369],["IIIT Tiruchirappalli","AIDS",29390],["IIIT Sri City","ECE",29473],["NIT Andhra Pradesh","ECE",29569],["Punjab Engineering College","EEE",29737],["NIT Agartala","ECE",30204],["IIIT Nagpur","AIDS",30598],["IIIT Pune","ECE",30683],["IIIT Bhopal","CSE",30996],["NIT Sikkim","CSE",31060],["NIT Sikkim","AIDS",31131],["NIT Goa","Mechanical",31138],["IIIT Kota","CSE",31149],["IIIT Naya Raipur","ECE",31275],["IIEST Shibpur","EEE",31283],["MANIT Bhopal","Mechanical",31290],["NIT Durgapur","Mechanical",31451],["IIIT Surat","CSE",31604],["IIIT Vadodara","CSE",31686],["IIIT Bhopal","AIDS",31763],["NIT Arunachal Pradesh","CSE",31966],["NIT Delhi","Civil",32027],["NIT Jalandhar","Mechanical",32242],["VNIT Nagpur","Chemical",32291],["IIIT Surat","CSE",33295],["IIIT Surat","MnC",33559],["NIT Srinagar","IT",33624],["IIIT Kota","AIDS",33638],["NIT Hamirpur","Mechanical",33766],["IIIT Nagpur","CSE",33918],["MNIT Jaipur","Civil",34145],["NIT Puducherry","EEE",34254],["MNNIT Allahabad","Civil",34311],["NIT Calicut","Civil",34315],["IIIT Bhopal","AIDS",34343],["IIIT Vadodara","AIDS",34557],["IIIT Guwahati","ECE",34571],["NIT Meghalaya","ECE",34994],["SGSITS Indore","CSE",35055],["IIIT Vadodara","CSE",35134],["BIT Mesra","ECE",35428],["NIT Srinagar","ECE",35590],["IIIT Guwahati","ECE",35680],["NIT Sikkim","ECE",35808],["IIIT Vadodara","MnC",35830],["NIT Silchar","Mechanical",35897],["NIT Uttarakhand","EEE",35964],["JNU School of Engineering","CSE",36117],["SVNIT Surat","Chemical",36226],["IIIT Vadodara","IT",36314],["IIIT Bhopal","CSE",36605],["IIIT Una","CSE",36689],["IIIT Kottayam","AIDS",36830],["MANIT Bhopal","Chemical",36844],["NIT Andhra Pradesh","EEE",36963],["IIIT Tiruchirappalli","ECE",37110],["NIT Durgapur","Chemical",37141],["IIIT Una","AIDS",37251],["IIITDM Kurnool","CSE",37282],["IIIT Nagpur","ECE",37473],["IIIT Sonepat","CSE",37632],["NIT Raipur","Mechanical",37644],["NIT Patna","Mechanical",37779],["NIT Agartala","EEE",37813],["VNIT Nagpur","Civil",37933],["IIIT Nagpur","ECE",37995],["IIIT Una","CSE",38362],["NIT Jalandhar","Chemical",38712],["IIIT Tiruchirappalli","ECE",38767],["IIIT Bhopal","MnC",38942],["IIIT Surat","ECE",39182],["SGSITS Indore","IT",39308],["IIIT Kota","ECE",39667],["IIEST Shibpur","Mechanical",39900],["NIT Puducherry","Mechanical",40048],["NIT Kurukshetra","Civil",40050],["IIIT Sonepat","AIDS",40065],["IIIT Bhopal","CSE",40355],["IIIT Kalyani","AIDS",40390],["IIIT Vadodara","ECE",40423],["IIIT Bhopal","IT",40826],["VNIT Nagpur","Chemical",40893],["NIT Mizoram","CSE",41038],["IIITDM Jabalpur","Mechanical",41275],["Punjab Engineering College","Mechanical",41505],["IIIT Sonepat","AIDS",41618],["NIT Mizoram","MnC",42029],["NIT Nagaland","CSE",42326],["NIT Uttarakhand","Mechanical",42525],["NIT Hamirpur","Chemical",42699],["IIIT Kottayam","ECE",43031],["NIT Raipur","Chemical",43044],["NIT Jamshedpur","Civil",43238],["NIT Manipur","CSE",43239],["IIIT Bhubaneswar","CSE",43248],["IIIT Sonepat","IT",43511],["IIIT Ranchi","CSE",43556],["IIIT Ranchi","AIDS",43569],["IIITDM Kurnool","AIDS",43631],["NIT Srinagar","EEE",43664],["IIIT Kottayam","CSE",43688],["IIIT Raichur","CSE",43701],["NIT Durgapur","Civil",43724],["NIT Andhra Pradesh","Mechanical",44088],["IIIT Una","ECE",44154],["IIIT Bhopal","ECE",44189],["BIT Mesra","EEE",44295],["NIT Meghalaya","EEE",44300],["NIT Agartala","Mechanical",44427],["MANIT Bhopal","Civil",44428],["NIT Sikkim","EEE",44624],["JNU School of Engineering","ECE",44723],["SVNIT Surat","Civil",44740],["NIT Andhra Pradesh","Chemical",44755],["IIIT Kottayam","CSE",45036],["IIIT Dharwad","CSE",45308],["IIIT Bhubaneswar","IT",45329],["IIIT Kottayam","MnC",45535],["NIT Arunachal Pradesh","ECE",45717],["IIITDM Kancheepuram","Mechanical",45984],["IIIT Vadodara, Diu campus","CSE",46054],["NIT Jalandhar","Civil",46085],["SGSITS Indore","ECE",46234],["NIT Goa","Civil",46260],["IIIT Kalyani","CSE",46336],["IIIT Dharwad","AIDS",46967],["IIIT Ranchi","MnC",47074],["NIT Manipur","ECE",47217],["IIIT Raichur","AIDS",47443],["IIIT Dharwad","AIDS",47501],["NIT Nagaland","ECE",47733],["IIIT Kalyani","CSE",47762],["IIIT Bhubaneswar","ECE",47859],["NIT Srinagar","Mechanical",47917],["IIIT Bhagalpur","CSE",48416],["IIIT Raichur","MnC",48538],["NIT Hamirpur","Civil",48638],["IIITDM Kurnool","ECE",48642],["IIIT Ranchi","ECE",48761],["IIIT Dharwad","ECE",48882],["IIIT Vadodara, Diu campus","CSE",49085],["IIIT Ranchi","ECE",49255],["NIT Raipur","Civil",49598],["NIT Mizoram","ECE",49700],["NIT Arunachal Pradesh","EEE",49957],["IIIT Vadodara, Diu campus","AIDS",49989],["IIIT Agartala","CSE",50027],["NIT Silchar","Civil",50179],["IIIT Bhubaneswar","EEE",50414],["IIIT Kalyani","ECE",50809],["IIIT Vadodara, Diu campus","ECE",50829],["NIT Patna","Civil",50873],["NIT Meghalaya","Mechanical",50947],["IIIT Bhagalpur","MnC",51316],["NIT Uttarakhand","Civil",51417],["NIT Sikkim","Mechanical",52017],["NIT Nagaland","EEE",52229],["NIT Puducherry","Civil",52613],["IIIT Bhagalpur","ECE",52650],["NIT Manipur","EEE",52659],["NIT Mizoram","EEE",52894],["NIT Andhra Pradesh","Civil",53408],["BIT Mesra","Mechanical",53694],["NIT Agartala","Chemical",54037],["NIT Srinagar","Chemical",54059],["SGSITS Indore","EEE",54109],["IIEST Shibpur","Civil",54593],["NIT Arunachal Pradesh","Mechanical",54635],["NIT Manipur","Mechanical",54811],["IITRAM Ahmedabad","CSE",55074],["IIITDM Kurnool","Mechanical",55564],["SGSITS Indore","Mechanical",55918],["NIAMT Ranchi","CSE",57205],["NIT Mizoram","Mechanical",57367],["NIT Agartala","Civil",57920],["Punjab Engineering College","Civil",58279],["Central University of Rajasthan","CSE",58353],["J.K. Institute, University of Allahabad","AIDS",58569],["NIT Meghalaya","Civil",58913],["NIT Nagaland","Mechanical",59028],["NIT Srinagar","Civil",59039],["Assam University, Silchar","CSE",59095],["BIT Mesra, Patna campus","CSE",59171],["IIIT Manipur","CSE",59813],["NITTTR Bhopal","AIDS",60304],["BIT Mesra, Patna campus","AIDS",60379],["GKCIET Malda","AIDS",60668],["Gati Shakti Vishwavidyalaya","AIDS",61221],["CIT Kokrajhar","CSE",61422],["NIT Agartala","Chemical",61482],["NIT Sikkim","Civil",61708],["NIT Arunachal Pradesh","Civil",61716],["BIT Mesra","Chemical",61847],["Puducherry Technological University","CSE",62405],["NIELIT Aurangabad","CSE",62469],["NIT Manipur","Civil",62614],["NIT Mizoram","Civil",62780],["IIIT Manipur","AIDS",63321],["Puducherry Technological University","IT",63644],["Central University of Karnataka","AIDS",63803],["BIT Mesra","Civil",64296],["SGSITS Indore","Civil",64315],["Puducherry Technological University","Chemical",64410],["Puducherry Technological University","AIDS",64597],["NIT Nagaland","Civil",64955],["BIT Mesra, Deoghar campus","AIDS",65006],["NIELIT Ropar","ECE",65145],["Tezpur University","CSE",65606],["Gati Shakti Vishwavidyalaya","ECE",66086],["IITRAM Ahmedabad","EEE",66311],["IIIT Manipur","CSE",66567],["NIAMT Ranchi","Mechanical",67448],["BIT Mesra, Patna campus","ECE",67453],["IIIT Manipur","CSE",67545],["Puducherry Technological University","EEE",67555],["SLIET Longowal","CSE",68425],["NIELIT Patna","CSE",68926],["Assam University, Silchar","ECE",69078],["NERIST Nirjuli","CSE",69130],["Central University of Rajasthan","ECE",69310],["BIT Mesra, Deoghar campus","CSE",69578],["J.K. Institute, University of Allahabad","ECE",70233],["IIIT Manipur","ECE",70259],["Puducherry Technological University","Mechanical",70294],["IIIT Manipur","ECE",70610],["Central University of Karnataka","MnC",70672],["Rajiv Gandhi National Aviation University","AIDS",71026],["IITRAM Ahmedabad","Mechanical",71219],["Puducherry Technological University","ECE",71243],["SLIET Longowal","AIDS",71810],["Tezpur University","ECE",71851],["BIT Mesra, Deoghar campus","ECE",72172],["NIELIT Aurangabad","ECE",72235],["Central University of Haryana","CSE",72391],["NIELIT Ajmer","CSE",73128],["Tezpur University","EEE",73682],["Central University of Punjab","CSE",73747],["Central University of Karnataka","ECE",73957],["NIELIT Gorakhpur","CSE",74399],["Shri Mata Vaishno Devi University","CSE",75005],["NERIST Nirjuli","Civil",75189],["NIELIT Aizawl","AIDS",75595],["Rajiv Gandhi National Aviation University","ECE",75670],["CSVTU Bhilai","CSE",75802],["SLIET Longowal","ECE",76457],["Gati Shakti Vishwavidyalaya","EEE",77350],["BIT Mesra, Patna campus","EEE",77832],["Shri Mata Vaishno Devi University","MnC",77962],["BIT Mesra, Deoghar campus","EEE",78405],["Central University of Jharkhand","CSE",80383],["NIELIT Gorakhpur","ECE",81145],["BIT Mesra, Deoghar campus","Mechanical",81513],["CIT Kokrajhar","ECE",81560],["Mizoram University","CSE",81646],["Guru Ghasidas Vishwavidyalaya","CSE",81882],["GKCIET Malda","EEE",82155],["Gati Shakti Vishwavidyalaya","Mechanical",82413],["IITRAM Ahmedabad","Civil",83872],["NITTTR Bhopal","Mechanical",84179],["Tezpur University","Mechanical",84683],["Dr. H. S. Gour University, Sagar","CSE",84762],["BIT Mesra, Patna campus","Mechanical",84916],["Central University of Jammu","ECE",85026],["SLIET Longowal","EEE",85053],["NITTTR Bhopal","ECE",85523],["Central University of Karnataka","EEE",85529],["Gurukula Kangri (Deemed to be University)","CSE",86028],["Puducherry Technological University","Civil",86633],["NITTTR Bhopal","EEE",86888],["Central University of Jammu","CSE",88211],["Shri Mata Vaishno Devi University","ECE",89474],["Guru Ghasidas Vishwavidyalaya","AIDS",89968],["CIT Kokrajhar","Civil",90114],["CSVTU Bhilai","AIDS",91491],["Mizoram University","IT",91673],["CSVTU Bhilai","AIDS",91704],["Guru Ghasidas Vishwavidyalaya","Chemical",91843],["Tezpur University","Civil",92138],["BIT Mesra, Patna campus","Civil",92313],["Central University of Haryana","EEE",93447],["North-Eastern Hill University","IT",94055],["Gati Shakti Vishwavidyalaya","Civil",94237],["GKCIET Malda","Mechanical",95424],["Shri Mata Vaishno Devi University","Mechanical",95623],["Shri Mata Vaishno Devi University","EEE",95688],["SLIET Longowal","Chemical",96358],["NITTTR Bhopal","Civil",96629],["Central University of Jammu","CSE",96878],["Guru Ghasidas Vishwavidyalaya","IT",96999],["Guru Ghasidas Vishwavidyalaya","ECE",97010],["North-Eastern Hill University","ECE",97308],["Shri Mata Vaishno Devi University","Civil",97684],["Gurukula Kangri (Deemed to be University)","ECE",98224],["Mizoram University","ECE",98953],["Guru Ghasidas Vishwavidyalaya","EEE",101968],["SLIET Longowal","Mechanical",102053],["Central University of Jammu","ECE",102355],["Central University of Jammu","MnC",102490],["SLIET Longowal","Civil",102616],["Dr. H. S. Gour University, Sagar","ECE",102719],["Central University of Jharkhand","EEE",102997],["GKCIET Malda","Civil",104191],["Mizoram University","EEE",106124],["Gurukula Kangri (Deemed to be University)","EEE",106140],["Central University of Jharkhand","Civil",109538],["Central University of Haryana","Civil",110615],["Mizoram University","Civil",111490],["Guru Ghasidas Vishwavidyalaya","Mechanical",111512],["Islamic University of Science and Technology","EEE",112513],["Guru Ghasidas Vishwavidyalaya","Civil",113603],["Gurukula Kangri (Deemed to be University)","Mechanical",115457],["CSVTU Bhilai","Civil",116916]];
+const LABEL = {AIDS: 'AI and data', EEE: 'Electrical', MnC: 'Maths and computing'};
+const FIRST = 3, LAST = 310;               // cut-offs the slider travels between
 // Same rule as src/lib/predict.ts in KaunsaCareer
-const chanceFor = (rank, closing) => { const r = rank / closing; return r <= .8 ? 'Safe' : r <= 1 ? 'Likely' : r <= 1.2 ? 'Reach' : 'Closed'; };
-
-const rows = CUTOFFS.map(([college, branch, closing]) => {
-  const li = document.createElement('li');
-  const b = document.createElement('b'), i = document.createElement('i'), em = document.createElement('em'), left = document.createElement('span');
-  b.textContent = college; i.textContent = closing.toLocaleString('en-IN');
-  left.append(b, document.createElement('br'), LABEL[branch] || branch);
-  li.append(left, i, em); $('tape').append(li);
-  return {li, em, closing, was: ''};
-});
-
-let rowH = 62, boxH = 600;                 // measured once, not on every frame
-const measure = () => { rowH = rows[0].li.offsetHeight; boxH = $('tape').parentElement.clientHeight; };
-
-function setRank(t) {                       // t runs from 0 to 1
-  const x = FIRST + t * (LAST - FIRST), i = Math.floor(x);
+const chanceFor = (rank, closing) => { const r = rank / closing; return r <= .8 ? 'Safe' : r <= 1 ? 'Likely' : r <= 1.2 ? 'Reach' : ''; };
+let at = 0;
+function setRank(v) {                       // v runs from 0 to 1000, like the slider
+  at = v;
+  const x = FIRST + v / 1000 * (LAST - FIRST), i = Math.min(LAST - 1, Math.floor(x));
   const rank = Math.round(CUTOFFS[i][2] + (CUTOFFS[i + 1][2] - CUTOFFS[i][2]) * (x - i));
-  const n = {Safe: 0, Likely: 0, Reach: 0, Closed: 0};
-  for (const r of rows) {
-    const c = chanceFor(rank, r.closing); n[c]++;
-    if (c !== r.was) { r.em.textContent = r.was = c; r.li.className = c === 'Closed' ? 'no' : ''; }
-  }
+  const n = {Safe: 0, Likely: 0, Reach: 0, '': 0};
+  for (const c of CUTOFFS) n[chanceFor(rank, c[2])]++;
   $('num').textContent = rank.toLocaleString('en-IN');
-  const sum = `${n.Safe + n.Likely + n.Reach} options: ${n.Safe} safe, ${n.Likely} likely, ${n.Reach} a reach.`;
-  if (sum !== setRank.last) $('sum').textContent = setRank.last = sum;
-  $('tape').style.transform = `translate3d(0,${boxH * .4 - x * rowH}px,0)`;
+  for (const k of ['Safe', 'Likely', 'Reach']) { const b = $('n' + k[0]); b.textContent = n[k]; b.parentElement.style.flexGrow = Math.max(n[k], 1); }
+  const start = Math.max(0, CUTOFFS.findIndex(c => c[2] >= rank) - 2);
+  $('near').replaceChildren(...CUTOFFS.slice(start, start + 4).map(([college, branch, closing]) => {
+    const li = document.createElement('li'), s = document.createElement('span'), r = document.createElement('i'), b = document.createElement('b');
+    s.textContent = `${college}, ${LABEL[branch] || branch}`; r.textContent = closing.toLocaleString('en-IN'); b.textContent = chanceFor(rank, closing);
+    li.append(s, r, b); return li;
+  }));
 }
-
-// A spring carries the tape to its goal, so every move starts and stops softly
-let pos = 0, speed = 0, goal = 0, pull = 12, before = 0, moving = false;
-function spring(now) {
-  let dt = Math.min(.05, Math.max(0, now - before) / 1000); before = now;
-  for (; dt > 0; dt -= .004) { const h = Math.min(dt, .004); speed += (pull * (goal - pos) - 2 * Math.sqrt(pull) * speed) * h; pos += speed * h; }
-  moving = Math.abs(goal - pos) > .0002 || Math.abs(speed) > .001;
-  if (!moving) { pos = goal; speed = 0; }
-  setRank(clamp(pos));
-  if (moving) requestAnimationFrame(spring);
-}
-function moveTo(t, strength) {
-  goal = clamp(t); pull = strength;
-  if (!live) { pos = goal; return setRank(pos); }
-  if (!moving) { moving = true; before = performance.now(); requestAnimationFrame(spring); }
-}
-const placeOf = rank => { let i = FIRST; while (i < LAST && CUTOFFS[i + 1][2] <= rank) i++; return (i + (rank - CUTOFFS[i][2]) / (CUTOFFS[i + 1][2] - CUTOFFS[i][2]) - FIRST) / (LAST - FIRST); };
-const showRank = rank => { const t = placeOf(rank); $('rank').value = t * 1000; moveTo(t, 16); };
+const place = rank => { let i = FIRST; while (CUTOFFS[i + 1][2] <= rank) i++; return (i + (rank - CUTOFFS[i][2]) / (CUTOFFS[i + 1][2] - CUTOFFS[i][2]) - FIRST) / (LAST - FIRST) * 1000; };
 let touched = false;
-$('rank').addEventListener('input', e => { touched = true; moveTo(e.target.value / 1000, 220); });
-for (const b of document.querySelectorAll('[data-rank]')) b.addEventListener('click', () => { touched = true; showRank(+b.dataset.rank); });
-addEventListener('resize', () => { measure(); setRank(clamp(pos)); });
-measure(); setRank(0);
+$('rank').addEventListener('input', e => { touched = true; cancelAnimationFrame(running.rank); setRank(+e.target.value); });
+setRank(place(14500)); $('rank').value = at;
 
-/* ---------- 2. Abhi's notes: [text, private?, start row, row after ranking] ---------- */
-$('notes').innerHTML = [['Note about a project', 0, 0, 1], ['Private note', 1, 1, 4], ['Resume PDF', 0, 2, 0], ['Private note', 1, 3, 5], ['Note about cricket', 0, 4, 3], ['Note about React', 0, 5, 2]]
-  .map(([t, p, a, b]) => `<div class="nt ${p ? 'pv' : ''} ${b < 3 ? 'top3' : ''}" style="--a:${a};--b:${b}">${t}${p ? '<i>Locked</i>' : ''}</div>`).join('');
-const steps = [...document.querySelectorAll('.steps li')];
-let timer = 0;
-const showStep = n => { $('pan').dataset.s = n; steps.forEach((li, i) => li.classList.toggle('on', i === n - 1)); };
-function playSteps(n = 1) {                 // plays through once and rests on the last step
-  $('steps').classList.toggle('play', n < 4); showStep(n);
-  if (n < 4) timer = setTimeout(playSteps, 2800, n + 1);
-}
-steps.forEach((li, i) => li.firstElementChild.addEventListener('click', () => { clearTimeout(timer); timer = -1; $('steps').classList.remove('play'); showStep(i + 1); }));
-showStep(1);
-
-/* ---------- 3. A real EAN-13 barcode ---------- */
+/* ---------- 2. A real EAN-13 barcode ---------- */
 {
   const L = ['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011'];
   const P = ['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL'];
   const flip = s => s.replace(/./g, c => 1 - c), back = s => [...s].reverse().join('');
-  const d = [...'8901262151306'].map(Number);
+  const d = [...'3017620422003'].map(Number);
   const bits = '101' + d.slice(1, 7).map((n, i) => P[d[0]][i] === 'L' ? L[n] : back(flip(L[n]))).join('') + '01010' + d.slice(7).map(n => flip(L[n])).join('') + '101';
   const path = [...bits].map((b, i) => b === '1' ? `M${i} 0h1v10h-1z` : '').join('');
   $('bars').insertAdjacentHTML('afterbegin', ['dim', 'full'].map(c => `<svg class="${c}" viewBox="0 0 95 10" preserveAspectRatio="none"><path d="${path}"/></svg>`).join(''));
 }
 
-/* ---------- Gallery buttons ---------- */
-const track = $('track'), panels = [...document.querySelectorAll('.pn')];
-const slide = d => track.scrollBy({left: d * (panels[1].offsetLeft - panels[0].offsetLeft), behavior: live ? 'smooth' : 'auto'});
-$('prev').onclick = () => slide(-1); $('next').onclick = () => slide(1);
-track.addEventListener('keydown', e => { const d = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (d && e.target === track) { e.preventDefault(); slide(d); } });
-const ends = () => { $('prev').disabled = track.scrollLeft < 8; $('next').disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 8; };
-track.addEventListener('scroll', ends, {passive: true}); addEventListener('resize', ends); ends();
+/* ---------- 3. The shelf: one project open at a time ---------- */
+const files = [...document.querySelectorAll('.st')];
+function play(st) {
+  if (st.id === 'kaunsacareer' && !touched) count('rank', 0, place(14500), 1800, v => { setRank(v); $('rank').value = v; });
+  if (st.id === 'gali' && !toured) { toured = true; setTimeout(goTo, 500, 2); }   // home city: Meerut
+  if (st.id === 'abhi') ask(0);
+}
 
-/* ---------- Each scene plays once, when it comes into view ---------- */
+/* MeriGali: fares from the app's own list */
+const TRIPS = [
+  ['Railway Station to Hawa Mahal', '₹80 to 120', 'From travel guides'],
+  ['New Delhi Station to Red Fort', '₹60', 'Government meter rate, 2023'],
+  ['Railway Station to Bus Stand', '₹40 to 50', 'From our first Meerut list'],
+  ['Charbagh to Hazratganj', '₹34', 'Approved rate, February 2023'],
+  ['Varanasi Junction to Assi Ghat', '₹150 to 250', 'From travel guides']];
+let toured = !live;
+function goTo(i) {
+  $('gali').style.setProperty('--at', i);
+  [$('route').textContent, $('price').textContent, $('from').textContent] = TRIPS[i];
+  document.querySelectorAll('[data-city]').forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+}
+document.querySelectorAll('[data-city]').forEach((b, k) => b.addEventListener('click', () => { toured = true; goTo(k); }));
+goTo(live ? 0 : 2);
+
+/* Abhi: replies copied from the live app */
+const TALK = [
+  ['What are you building right now?', 'basically right now i am working at kaunsahostel building an AI chatbot for students and developing features for student accommodation…'],
+  ['Kya chal raha hai aajkal?', 'are basically abhi toh full-stack development aur naye projects pe hi dhyan hai…'],
+  ['Are you the real Abhinav?', 'nahi yaar, main real abhinav nahi hoon, unka ai twin hoon!']];
+// All three talks share one space, so the card never changes size when you switch
+$('chat').replaceChildren(...TALK.map(talk => { const t = document.createElement('div'); t.className = 'talk'; t.append(...talk.map((text, k) => { const d = document.createElement('div'); d.className = k ? 'abhi' : 'you'; d.textContent = text; return d; })); return t; }));
+function ask(i) {
+  [...$('chat').children].forEach((t, k) => { t.classList.toggle('now', k === i); t.setAttribute('aria-hidden', k !== i); });
+  document.querySelectorAll('[data-ask]').forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+}
+document.querySelectorAll('[data-ask]').forEach((b, k) => b.addEventListener('click', () => ask(k)));
+ask(0);
+
+/* Shutters */
+document.querySelectorAll('.box').forEach(box => {
+  const word = box.querySelector('.word'), inside = box.querySelector('.in2'); inside.inert = true;
+  const toggle = () => {
+    const on = box.classList.toggle('open'); word.setAttribute('aria-expanded', on); inside.inert = !on;
+    word.textContent = on ? 'Close' : 'Open'; box.classList.remove('go');
+    if (on) setTimeout(() => { box.classList.add('go'); if (box.id === 'real') count('score', 0, 37, 1600, v => $('score').textContent = Math.round(v)); }, live ? 500 : 0);
+  };
+  word.addEventListener('click', toggle); box.querySelector('.shut').addEventListener('click', toggle);
+  // The first shutter rolls up by itself, so visitors see that shutters open
+  if (live && box.id === 'food') { const look = new IntersectionObserver(([e]) => { if (e.isIntersecting) { look.disconnect(); if (!box.classList.contains('open')) toggle(); } }, {threshold: .45}); look.observe(box); }
+});
+function openFile(st) {
+  for (const f of files) {
+    const on = f === st;
+    f.classList.toggle('open', on); f.classList.toggle('after', files.indexOf(f) > files.indexOf(st)); f.classList.remove('go');
+    f.querySelector('.name').setAttribute('aria-expanded', on);
+    f.querySelector('.inside').inert = !on;
+  }
+  clearTimeout(openFile.t); openFile.t = setTimeout(() => { st.classList.add('go'); play(st); }, live ? 450 : 0);
+}
+files.forEach(f => f.querySelector('.name').addEventListener('click', () => openFile(f)));
+files.forEach((f, i) => { f.querySelector('.inside').inert = i > 0; });
 if (live) {
-  const seen = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) {
-    seen.unobserve(e.target);
-    if (e.target.id === 'rankscene') { if (!touched) showRank(14500); }
-    else if (e.target.id === 'pan') { if (!timer) playSteps(); }
-    else e.target.classList.add('go');
-  } }, {threshold: .45});
-  [$('rankscene'), $('pan'), ...panels].forEach(el => seen.observe(el));
-} else { showRank(14500); showStep(4); }
+  const shelf = new IntersectionObserver(([e]) => { if (e.isIntersecting) { shelf.disconnect(); if (files[0].classList.contains('open')) openFile(files[0]); } }, {threshold: .35});
+  shelf.observe($('shelf'));
+} else openFile(files[0]);
 
-/* ---------- Copy email, then stamp ---------- */
+/* ---------- 4. The ID card hangs from its lanyard: a damped pendulum you can pull ---------- */
+{
+  const card = $('badge'); let ang = live ? 34 : 0, vel = 0, held = false, last = performance.now(), awake = false, y0 = scrollY;
+  const paint = () => card.style.transform = `rotate(${ang}deg)`;
+  const swing = now => {
+    const dt = Math.min(.03, Math.max(0, now - last) / 1000); last = now;
+    if (!held) { vel += (-22 * ang - 1.15 * vel) * dt; ang += vel * dt; }
+    paint();
+    awake = held || Math.abs(ang) > .05 || Math.abs(vel) > .1;
+    if (awake) requestAnimationFrame(swing);
+  };
+  const wake = () => { if (!awake && live) { awake = true; last = performance.now(); requestAnimationFrame(swing); } };
+  const aim = e => { const r = card.parentElement.getBoundingClientRect(); ang = clampA(-Math.atan2(e.clientX - (r.left + r.width / 2), Math.max(120, e.clientY - r.top)) * 57.3); };
+  const clampA = n => Math.max(-48, Math.min(48, n));
+  const flip = () => { const on = card.classList.toggle('flip'); card.querySelector('.front').inert = on; card.querySelector('.rear').inert = !on; };
+  card.querySelectorAll('.turn').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); flip(); vel += 60; wake(); }));
+  let from = 0;
+  card.addEventListener('pointerdown', e => { if (!live || e.target.closest('.turn')) return; from = e.clientX; held = true; vel = 0; card.setPointerCapture(e.pointerId); wake(); });
+  card.addEventListener('pointermove', e => { if (held && Math.abs(e.clientX - from) > 4) aim(e); });
+  card.addEventListener('pointerup', e => { if (held && Math.abs(e.clientX - from) < 5) flip(); held = false; });
+  card.addEventListener('pointercancel', () => held = false);
+  addEventListener('scroll', () => { const d = scrollY - y0; y0 = scrollY; if (scrollY < innerHeight && !held) { vel += Math.max(-14, Math.min(14, d * .5)); wake(); } }, {passive: true});
+  paint(); wake();
+}
+
+/* ---------- 5. The story lights up word by word while scrolling ---------- */
+{
+  const words = [];
+  for (const n of [...$('story').childNodes]) {
+    if (n.tagName === 'I') continue;
+    const wrap = t => t.split(/(\s+)/).map(w => { if (!w.trim()) return w; const e = document.createElement('span'); e.textContent = w; words.push(e); return e; });
+    if (n.nodeType === 3) n.replaceWith(...wrap(n.textContent)); else n.replaceChildren(...wrap(n.textContent));
+  }
+  $('story').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { const open = b.getAttribute('aria-expanded') === 'true'; b.setAttribute('aria-expanded', !open); b.nextElementSibling.hidden = open; }));
+  if (live) {
+    const light = () => { const r = $('story').getBoundingClientRect(), p = (innerHeight * .82 - r.top) / (r.height + innerHeight * .22); words.forEach((w, i) => w.classList.toggle('lit', i / words.length < p)); };
+    addEventListener('scroll', light, {passive: true}); addEventListener('resize', light); light();
+  } else words.forEach(w => w.classList.add('lit'));
+}
+
+/* ---------- 6. Pick a start date and the envelope opens with the letter written ---------- */
+{
+  const days = Array.from({length: 7}, (_, i) => { const d = new Date(); d.setDate(d.getDate() + i + 1); return d; });
+  $('days').innerHTML = days.map(d => `<li><button type="button" aria-pressed="false" aria-label="${d.toLocaleDateString('en-IN', {weekday: 'long', day: 'numeric', month: 'long'})}"><span>${d.toLocaleDateString('en-IN', {weekday: 'short'})}</span><b>${d.getDate()}</b></button></li>`).join('');
+  const all = [...$('days').querySelectorAll('button')];
+  const pick = i => {
+    all.forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+    const when = days[i].toLocaleDateString('en-IN', {weekday: 'long', day: 'numeric', month: 'long'});
+    $('when').textContent = when;
+    $('send').href = 'mailto:abhinavpandey19september@gmail.com?subject=' + encodeURIComponent('Can you start on ' + when + '?') + '&body=' + encodeURIComponent('Hi Abhinav,\n\nI saw your portfolio. Can you start with us on ' + when + '?\n\n');
+    $('env').classList.add('open'); $('letter').inert = false;
+    if (innerWidth <= 760) $('env').parentElement.scrollIntoView({block: 'center', behavior: live ? 'smooth' : 'auto'});
+  };
+  all.forEach((b, i) => b.addEventListener('click', () => pick(i)));
+  $('seal').addEventListener('click', () => pick(0));
+}
+
+/* ---------- Copy email ---------- */
 for (const b of document.querySelectorAll('[data-copy]')) b.addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText('abhinavpandey19september@gmail.com'); }
-  catch { b.textContent = 'Copy it from the bottom of the page'; return; }
-  const s = b.closest('header, #contact').querySelector('.stamp');
-  s.querySelector('small').textContent = new Date().toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'});
-  s.classList.remove('on'); void s.offsetWidth; s.classList.add('on');
-  $('say').textContent = 'Email copied';
+  let done = 'Email copied';
+  try { await navigator.clipboard.writeText('abhinavpandey19september@gmail.com'); } catch { done = 'Could not copy'; }
+  b.textContent = $('say').textContent = done;
+  setTimeout(() => b.textContent = 'Copy my email', 2500);
 });
 }</script>
 </body></html>
